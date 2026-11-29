@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "5d5c2b991abd2af2",
+        "id": "17c4d3238718a3fb",
         "type": "tabs",
         "children": [
           {
-            "id": "14eff326eeecb1a1",
+            "id": "0581702451a94a43",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -192,8 +192,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "14eff326eeecb1a1",
+  "active": "0581702451a94a43",
   "lastOpenFiles": [
+    "Programming notes/Assembly/Notes/Processor/Chip & Chipset.md",
+    "Programming notes/Assembly/Notes/Memory/Storage.md",
+    "Programming notes/Computer Science/Networking/Networking basics.md",
+    "Programming notes/Assembly/Notes/Fundamentals/Operation system.md",
+    "Programming notes/Assembly/Notes/Fundamentals",
+    "Programming notes/Assembly/Notes/Fundamentals/Algorithms.md",
     "Prompt AI.md",
     "General notes/Spanish/palabras o frases.md",
     "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/multer node.js.md",
@@ -208,7 +214,6 @@
     "Programming notes/Computer Science/Linux/Ethnical hacking/Wi-Fi hacking/Cybersecurity hands-on course.md",
     "Programming notes/Computer Science/Linux/Ethnical hacking/Wi-Fi hacking/Detect deauthentication attacks.md",
     "Programming notes/Computer Science/Linux/Terminal commands.md",
-    "Programming notes/Computer Science/Networking/Networking basics.md",
     "Programming notes/Computer Science/Networking/Fundamentals",
     "Programming notes/Computer Science/Linux/Ethnical hacking/Sniffing attack.md",
     "Programming notes/Computer Science/Networking/Fundamentals/Analyzing network.md",
@@ -220,13 +225,9 @@
     "Programming notes/Computer Science/Database/Creación/SQL learning/1. Users, Tables, Types.md",
     "Programming notes/Computer Science/Database/Creación/SQL learning/3. Select, Insert, Check.md",
     "Programming notes/Computer Science/Database/Instalación Oracle.md",
-    "Programming notes/Assembly/Notes/Execution.md",
-    "Programming notes/Assembly/Notes/Processor/Chip & Chipset.md",
+    "Programming notes/Assembly/Notes/Fundamentals/Execution.md",
     "Programming notes/Computer Science/Other/Images/Images_2/Pasted image 20261127132616.png",
-    "Programming notes/Assembly/Notes/Software.md",
-    "Programming notes/Assembly/Utilities/Softwares.md",
-    "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/cors node.js.md",
-    "Programming notes/Computer Science/Programming/JavaScript/Backend/Express/Basics.md",
+    "Programming notes/Assembly/Notes/Fundamentals/Software.md",
     "Programming notes/Computer Science/Other/Images/Images_2/Pasted image 20261127130504.png",
     "Programming notes/Computer Science/Programming/Java/Fundamentals",
     "Programming notes/Assembly/Notes/Motherboard & utilites/Advices",
