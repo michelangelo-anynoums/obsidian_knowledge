@@ -11,10 +11,14 @@
             "id": "0581702451a94a43",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Programming notes/Assembly/Notes/Memory/Memory.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Memory"
             }
           }
         ]
@@ -156,6 +160,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Programming notes/Assembly/Notes/Memory/Memory.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -194,8 +199,12 @@
   },
   "active": "0581702451a94a43",
   "lastOpenFiles": [
-    "Programming notes/Assembly/Notes/Processor/Chip & Chipset.md",
+    "Programming notes/Assembly/Notes/Memory/RAM.md",
     "Programming notes/Assembly/Notes/Memory/Storage.md",
+    "Programming notes/Assembly/Notes/Memory/Linux_HDD_Recovery_Field_Guide.pdf",
+    "Programming notes/Assembly/Notes/Memory/Memory.md",
+    "Programming notes/Assembly/Notes/FIle System/Essential concepts.md",
+    "Programming notes/Assembly/Notes/Processor/Chip & Chipset.md",
     "Programming notes/Computer Science/Networking/Networking basics.md",
     "Programming notes/Assembly/Notes/Fundamentals/Operation system.md",
     "Programming notes/Assembly/Notes/Fundamentals",
@@ -223,11 +232,7 @@
     "Programming notes/Computer Science/Networking/Fundamentals/OSI model.md",
     "Programming notes/Computer Science/Database/Creación/SQL learning/2. Alter, Constraints, Modify.md",
     "Programming notes/Computer Science/Database/Creación/SQL learning/1. Users, Tables, Types.md",
-    "Programming notes/Computer Science/Database/Creación/SQL learning/3. Select, Insert, Check.md",
-    "Programming notes/Computer Science/Database/Instalación Oracle.md",
-    "Programming notes/Assembly/Notes/Fundamentals/Execution.md",
     "Programming notes/Computer Science/Other/Images/Images_2/Pasted image 20261127132616.png",
-    "Programming notes/Assembly/Notes/Fundamentals/Software.md",
     "Programming notes/Computer Science/Other/Images/Images_2/Pasted image 20261127130504.png",
     "Programming notes/Computer Science/Programming/Java/Fundamentals",
     "Programming notes/Assembly/Notes/Motherboard & utilites/Advices",
@@ -238,7 +243,6 @@
     "Programming notes/Assembly/Presentations/UT4. Instalación de Linux.pdf",
     "Programming notes/Computer Science/Networking/Deployment website",
     "Programming notes/Computer Science/Database/Creación/Apuntes_RA2_Creacion_BD.pdf",
-    "Programming notes/Assembly/Presentations/Unconfirmed 588766.crdownload",
-    "Programming notes/Computer Science/Programming/Java/Methods/Unconfirmed 64206.crdownload"
+    "Programming notes/Assembly/Presentations/Unconfirmed 588766.crdownload"
   ]
 }
