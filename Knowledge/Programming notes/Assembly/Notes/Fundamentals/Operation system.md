@@ -3,6 +3,10 @@
 > An **Operating System (OS)** is the software that manages computer hardware and software, allowing applications to run.
 
 Examples: Linux, Windows, macOS, Android.
+
+> [!abstract] **How Does Linux Boot Process Work?** [Explained!](https://youtu.be/XpFsMB6FoOs)
+
+> [!important] **Linux boot process Explained** [Explained!](https://youtu.be/lLg0dp9Pic8)
 ## 1. ⚙️ Kernel
 
 The **kernel** is the core of the operating system. It manages hardware and system resources.

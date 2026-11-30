@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "17c4d3238718a3fb",
+        "id": "44891edbc8e38aa4",
         "type": "tabs",
         "children": [
           {
-            "id": "0581702451a94a43",
+            "id": "722b80cc94f13a37",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Programming notes/Assembly/Notes/Memory/Memory.md",
+                "file": "Programming notes/Computer Science/Programming/JavaScript/Backend/Express/Express template.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Memory"
+              "title": "Express template"
             }
           }
         ]
@@ -160,7 +160,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Programming notes/Assembly/Notes/Memory/Memory.md",
+                "file": "Programming notes/Computer Science/Programming/JavaScript/Backend/Express/Express template.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -197,22 +197,34 @@
       "bases:Create new base": false
     }
   },
-  "active": "0581702451a94a43",
+  "active": "722b80cc94f13a37",
   "lastOpenFiles": [
-    "Programming notes/Assembly/Notes/Memory/RAM.md",
-    "Programming notes/Assembly/Notes/Memory/Storage.md",
+    "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/better-sqlite3 node.js.md",
+    "Programming notes/Computer Science/Programming/JavaScript/Backend/Express/Express template.md",
+    "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries.md",
+    "Prompt AI.md",
+    "Programming notes/Assembly/Computer Hardware Roadmap.md",
+    "Programming notes/Assembly/Notes/Motherboard & utilites/Motherboard.md",
+    "Programming notes/Assembly/Notes/Motherboard & utilites/Thermal Paste theory.md",
     "Programming notes/Assembly/Notes/Memory/Linux_HDD_Recovery_Field_Guide.pdf",
+    "Programming notes/Assembly/Notes/Memory/Storage.md",
+    "Programming notes/Assembly/Images/imgupscaler-enhanced.png",
+    "Programming notes/Assembly/Images/Pasted image 20261130131916.png",
+    "Programming notes/Assembly/Images/Pasted image 20261130131813.png",
+    "Programming notes/Assembly/Notes/Fundamentals/Operation system.md",
+    "Programming notes/Assembly/Presentations/Practice/Conversiones_binarios.pdf",
+    "Programming notes/Assembly/Presentations/Practice/B1T2_Actividades_Microprocesador.pdf",
+    "Programming notes/Assembly/Presentations/Practice/Memoria_conceptos.pdf",
+    "Programming notes/Assembly/Presentations/Practice/UT2 - Práctica 1.pdf",
     "Programming notes/Assembly/Notes/Memory/Memory.md",
+    "Programming notes/Assembly/Notes/Memory/RAM.md",
     "Programming notes/Assembly/Notes/FIle System/Essential concepts.md",
     "Programming notes/Assembly/Notes/Processor/Chip & Chipset.md",
     "Programming notes/Computer Science/Networking/Networking basics.md",
-    "Programming notes/Assembly/Notes/Fundamentals/Operation system.md",
     "Programming notes/Assembly/Notes/Fundamentals",
     "Programming notes/Assembly/Notes/Fundamentals/Algorithms.md",
-    "Prompt AI.md",
     "General notes/Spanish/palabras o frases.md",
     "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/multer node.js.md",
-    "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries.md",
     "Programming notes/Computer Science/Programming/Java/Java Execution.md",
     "Programming notes/Computer Science/Networking/Fundamentals/ARP.md",
     "Programming notes/Computer Science/Other/Images/Images_2/Pasted image 20261128102150.png",
@@ -228,21 +240,10 @@
     "Programming notes/Computer Science/Networking/Fundamentals/Analyzing network.md",
     "Programming notes/Computer Science/Networking/Fundamentals/URL structure.md",
     "Programming notes/Computer Science/Other/Images/Images_2/Pasted image 20261128082833.png",
-    "Programming notes/Computer Science/Linux/Ethnical hacking/Utilities/MAC manipulation.md",
-    "Programming notes/Computer Science/Networking/Fundamentals/OSI model.md",
-    "Programming notes/Computer Science/Database/Creación/SQL learning/2. Alter, Constraints, Modify.md",
-    "Programming notes/Computer Science/Database/Creación/SQL learning/1. Users, Tables, Types.md",
     "Programming notes/Computer Science/Other/Images/Images_2/Pasted image 20261127132616.png",
     "Programming notes/Computer Science/Other/Images/Images_2/Pasted image 20261127130504.png",
     "Programming notes/Computer Science/Programming/Java/Fundamentals",
     "Programming notes/Assembly/Notes/Motherboard & utilites/Advices",
-    "Programming notes/Assembly/Images/Pasted image 20261127115952.png",
-    "Programming notes/Assembly/Images/Pasted image 20261127120417.png",
-    "Programming notes/Assembly/Images/Pasted image 20261127120409.png",
-    "Programming notes/Assembly/Images/Pasted image 20261127120239.png",
-    "Programming notes/Assembly/Presentations/UT4. Instalación de Linux.pdf",
-    "Programming notes/Computer Science/Networking/Deployment website",
-    "Programming notes/Computer Science/Database/Creación/Apuntes_RA2_Creacion_BD.pdf",
-    "Programming notes/Assembly/Presentations/Unconfirmed 588766.crdownload"
+    "Programming notes/Assembly/Images/Pasted image 20261127115952.png"
   ]
 }

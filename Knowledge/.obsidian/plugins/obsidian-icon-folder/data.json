@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiBookTemplate",
+      "FabNode",
       "LiRocket",
       "LiListOrdered",
-      "LiPcCase",
-      "LiKey",
-      "LiRoad"
+      "LiPcCase"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -288,5 +288,7 @@
   "Programming notes/WiFi mastery/Images": "LiImage",
   "Programming notes/WiFi mastery/Notes": "LiNotebookPen",
   "Programming notes/WiFi mastery/ROADMAP.md": "LiMap",
-  "Programming notes/WiFi mastery/Notes/Wireless Fundamentals.md": "LiWifi"
+  "Programming notes/WiFi mastery/Notes/Wireless Fundamentals.md": "LiWifi",
+  "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/better-sqlite3 node.js.md": "FabNode",
+  "Programming notes/Computer Science/Programming/JavaScript/Backend/Express/Express template.md": "LiBookTemplate"
 }

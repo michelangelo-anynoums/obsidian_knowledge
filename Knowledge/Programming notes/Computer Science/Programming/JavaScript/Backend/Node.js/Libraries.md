@@ -54,7 +54,7 @@
 - 📁 **multer** — Handles file uploads through `multipart/form-data`, with file size and storage configuration.
     - 🔗 Reference: [[multer node.js]]
 - 🗄️ **better-sqlite3** — Provides fast and simple SQLite database operations, including queries and transactions.
-    - 🔗 Reference: 
+    - 🔗 Reference: [[better-sqlite3 node.js]]
 - 💾 **connect-sqlite3** — Stores Express sessions in an SQLite database, allowing sessions to persist after server restarts.
     - 🔗 Reference: 
 - 🔑 **express-session** — Manages user sessions and authentication state using session cookies.

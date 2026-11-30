@@ -134,3 +134,35 @@ The main difference is the **interface and communication protocol**:
 > - 🚀 **NVMe SSD:** Flash storage, uses PCIe, offers very high performance.
 > 
 > **Remember:** HDDs store data magnetically, whereas SSDs store data electronically using NAND flash memory.
+
+---
+
+# 💻 USB Ports – Differences
+
+> [!important] **USB (Universal Serial Bus)** is a standard interface used to connect devices and transfer data and power.
+
+## 🔌 USB Port Types
+
+- **USB-A** – Traditional rectangular connector.
+- **USB-B** – Commonly used for printers and other peripherals.
+- **USB-C** – Modern, reversible connector supporting data, charging, and video.
+
+![[Pasted image 20261130131916.png|399]]
+
+## ⚡ USB Versions
+
+- **USB 2.0** – Up to 480 Mbps
+- **USB 3.0** – Up to 5 Gbps
+- **USB 3.1** – Up to 10 Gbps
+- **USB 3.2** – Up to 20 Gbps
+- **USB4** – Up to 40 Gbps or more, depending on the version.
+
+> [!tip] **Remember** USB connector type (A, B, C) is different from USB version (2.0, 3.0, 3.2, USB4). The connector shape does not necessarily indicate its speed.
+
+![[Pasted image 20261130131813.png|502]]
+
+---
+
+
+🎥 **Video reference:** [USB Ports Explained](https://www.youtube.com/watch?v=nBuww59lvHM)
+
