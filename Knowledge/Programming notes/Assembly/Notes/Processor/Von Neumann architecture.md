@@ -3,6 +3,14 @@
 
 ![[imgupscaler-enhanced.png|523]]
 
+
+
+### 🎥 *1. Video reference:* [Architecture explained!](https://www.youtube.com/watch?v=IEYFlGLAhyo)
+
+
+### 🎥 *2. Video reference:* [Von Neumann explained!](https://www.youtube.com/watch?v=GYlNoAMBY6o)
+
+
 The **von Neumann architecture** is a computer design in which **instructions and data are stored in the same main memory**. The CPU retrieves instructions from memory, processes them, and produces results.
 **Reference:** [CPU simulator](https://vnmsim.c2r0b.ovh/en-us)
 

@@ -4,9 +4,16 @@
 
 ---
 
+
 # 🖥️ CPU & Computer Architecture
 
 > [!summary] The big picture A **CPU** executes instructions. A **microprocessor** is a CPU implemented on a chip, while a **microcontroller** combines a CPU with memory and peripherals on a single chip. **ARM, x86, and RISC-V** are examples of instruction-set architectures. **RISC** describes a design philosophy. **Chipsets** are supporting hardware that connects the CPU to other parts of a computer.
+
+### 🎥 *1. Video reference:* [Architectures explained!](https://www.youtube.com/watch?v=6tbNew87fZU)
+
+
+### 🎥 *2. Video reference:* [Types of CPU explained!](https://www.youtube.com/watch?v=SSugEblOGTs)
+
 
 ---
 
@@ -145,7 +152,7 @@ Examples include:
 
 ---
 
-# # 💻 CISK
+# 💻 CISK
 
 **CISC** (Complex Instruction Set Computer) is a CPU architecture introduced in the **1970s** designed to execute complex tasks with **fewer lines of code**. Unlike other architectures that rely on simple, single-step instructions, CISC processors can perform **multiple low-level operations** (such as loading data, calculating, and storing results) within a **single instruction**.
 

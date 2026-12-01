@@ -56,7 +56,7 @@
 - 🗄️ **better-sqlite3** — Provides fast and simple SQLite database operations, including queries and transactions.
     - 🔗 Reference: [[better-sqlite3 node.js]]
 - 💾 **connect-sqlite3** — Stores Express sessions in an SQLite database, allowing sessions to persist after server restarts.
-    - 🔗 Reference: 
+    - 🔗 Reference: [[connect-sqlite3 node.js]]
 - 🔑 **express-session** — Manages user sessions and authentication state using session cookies.
     - 🔗 Reference: 
 - 🔐 **bcrypt** — Securely hashes passwords before storing them in the database and verifies passwords during login.

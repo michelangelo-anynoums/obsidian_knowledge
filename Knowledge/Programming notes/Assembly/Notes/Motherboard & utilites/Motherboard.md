@@ -2,6 +2,9 @@
 
 The **motherboard** is the **main circuit board** of a computer. It **connects** all computer parts so they can work together.
 
+### 🎥 *1. Video reference:* [Motherboard components explained!](https://www.youtube.com/watch?v=jfKOl1W8Ml4)
+
+
 ![[Pasted image 20261022061749.png]]
 ## Purpose
 
