@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "f7a46ebf563445a8",
+        "id": "b3df6aee94ce7f09",
         "type": "tabs",
         "children": [
           {
-            "id": "6a47f0dbeaa27258",
+            "id": "9c324eced69d2947",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -156,7 +156,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Programming notes/Computer Science/Database/Creación/SQL learning/3. Select, Insert, Check.md",
+                "file": "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/express-session node.js.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -195,6 +195,11 @@
   },
   "active": "05c5467a3805d651",
   "lastOpenFiles": [
+    "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries.md",
+    "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/express-session node.js.md",
+    "Prompt AI.md",
+    "Programming notes/Assembly/Notes/Memory/RAM.md",
+    "Programming notes/Assembly/Notes/Memory/Memory.md",
     "Programming notes/Computer Science/Database/Creación/Apuntes_RA3_Consultas.pdf",
     "Programming notes/Assembly/Notes/Motherboard & utilites/Motherboard.md",
     "Programming notes/Computer Science/Database/Creación/Unconfirmed 238512.crdownload",
@@ -202,9 +207,7 @@
     "Programming notes/Assembly/Notes/Processor/CPU term.md",
     "Programming notes/Assembly/Notes/Processor/GPU & memory.md",
     "Programming notes/Assembly/Notes/Processor/Von Neumann architecture.md",
-    "Prompt AI.md",
     "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/connect-sqlite3 node.js.md",
-    "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries.md",
     "Programming notes/Computer Science/Programming/JavaScript/Backend/Express/Express template.md",
     "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/better-sqlite3 node.js.md",
     "Programming notes/Assembly/Computer Hardware Roadmap.md",
@@ -219,8 +222,6 @@
     "Programming notes/Assembly/Presentations/Practice/B1T2_Actividades_Microprocesador.pdf",
     "Programming notes/Assembly/Presentations/Practice/Memoria_conceptos.pdf",
     "Programming notes/Assembly/Presentations/Practice/UT2 - Práctica 1.pdf",
-    "Programming notes/Assembly/Notes/Memory/Memory.md",
-    "Programming notes/Assembly/Notes/Memory/RAM.md",
     "Programming notes/Assembly/Notes/FIle System/Essential concepts.md",
     "Programming notes/Assembly/Notes/Processor/Chip & Chipset.md",
     "Programming notes/Computer Science/Networking/Networking basics.md",

@@ -58,7 +58,7 @@
 - 💾 **connect-sqlite3** — Stores Express sessions in an SQLite database, allowing sessions to persist after server restarts.
     - 🔗 Reference: [[connect-sqlite3 node.js]]
 - 🔑 **express-session** — Manages user sessions and authentication state using session cookies.
-    - 🔗 Reference: 
+    - 🔗 Reference: [[express-session node.js]]
 - 🔐 **bcrypt** — Securely hashes passwords before storing them in the database and verifies passwords during login.
     - 🔗 Reference: 
 - ✅ **zod** — Validates and checks incoming data, such as request bodies, parameters, and query strings.

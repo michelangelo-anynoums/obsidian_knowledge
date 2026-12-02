@@ -14,6 +14,8 @@ RAM temporarily stores the data and instructions a computer needs right now.
 
 Think of RAM as your **desk**: the bigger it is, the more things you can work on at once.
 
+> [!important] **How does RAM works:** [Explained!](https://www.youtube.com/watch?v=7dS92ADkezk)
+
 ![[Pasted image 20261018153725.png|315]]
 
 ## 2. ⚙️ DRAM — Dynamic RAM

@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiSend",
       "LiMagnet",
       "LiBookTemplate",
       "FabNode",
-      "LiRocket",
-      "LiListOrdered"
+      "LiRocket"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -291,5 +291,6 @@
   "Programming notes/WiFi mastery/Notes/Wireless Fundamentals.md": "LiWifi",
   "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/better-sqlite3 node.js.md": "FabNode",
   "Programming notes/Computer Science/Programming/JavaScript/Backend/Express/Express template.md": "LiBookTemplate",
-  "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/connect-sqlite3 node.js.md": "LiMagnet"
+  "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/connect-sqlite3 node.js.md": "LiMagnet",
+  "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/express-session node.js.md": "LiSend"
 }

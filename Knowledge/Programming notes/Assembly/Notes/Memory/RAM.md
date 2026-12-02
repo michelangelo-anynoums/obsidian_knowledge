@@ -28,6 +28,8 @@ When you open a program or run an application:
 
 ## 2. DDR Generations (Double Data Rate)
 
+> [!abstract] **DDR Generations: ** [Explained!](https://www.youtube.com/watch?v=n4g_9wfF67E)
+
 **DDR (Double Data Rate)** is a type of SDRAM (Synchronous Dynamic Random Access Memory) technology used in modern computers.
 
 DDR memory transfers data twice per clock cycle, allowing higher data-transfer rates without requiring the memory clock to run at twice the frequency.
