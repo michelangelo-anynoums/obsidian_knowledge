@@ -152,7 +152,7 @@ The motherboard connects the computer's components and allows them to communicat
 
 ---
 
-## 🧠 RAM — Random Access Memory [[RAM UNIT]]
+## 🧠 RAM — Random Access Memory [[Definition]]
 
 RAM temporarily stores data and instructions that the system is actively using.
 

@@ -24,7 +24,7 @@ When you open a program or run an application:
 
 > [!abstract] Related Concepts
 > 
-> - [[RAM MEMORY]]
+> - [[Types]]
 
 ---
 

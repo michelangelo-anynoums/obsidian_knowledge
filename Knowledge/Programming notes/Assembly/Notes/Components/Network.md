@@ -311,3 +311,85 @@ SOFTWARE = Uses the available functionality
 ```
 
 > [!important] Remember The chipset is the bridge between the physical hardware and the computer's digital communication system. The driver makes that hardware usable by the operating system.
+
+
+---
+
+# 🔄 Network Communication Flow — Application to Hardware and Back
+
+> [!abstract] Overview When an application sends data over a network, it travels through several software and hardware components before reaching the destination server. The receiving server processes the data and sends a response back through the reverse communication path.
+
+## 📤 1. Sending Data — Outbound Flow
+
+```
+🖥️ APPLICATION
+      ↓
+⚙️ CPU
+      ↓
+🐧 OPERATING SYSTEM / KERNEL
+      ↓
+🔌 NETWORK DRIVER
+      ↓
+🧩 CHIPSET / PCIe BUS
+      ↓
+🌐 NETWORK INTERFACE CARD (NIC)
+      ↓
+📡 ETHERNET CABLE / WI-FI
+      ↓
+🌍 NETWORK / INTERNET
+      ↓
+🖥️ DESTINATION SERVER
+```
+
+|Component|Responsibility|
+|---|---|
+|Application|Generates network data (HTTP, DNS, etc.)|
+|CPU|Executes application and networking instructions|
+|Kernel|Handles networking, sockets, TCP/UDP and IP|
+|Network Driver|Communicates with and controls the NIC|
+|Chipset / PCIe|Provides the hardware communication path|
+|NIC|Handles network transmission and frame processing|
+|Cable / Wi-Fi|Physically transports network signals|
+|Network|Routes traffic toward the destination|
+|Server|Receives and processes the request|
+
+## 📥 2. Receiving Data — Inbound Flow
+
+The destination server processes the request and generates a response. The response travels back through the network:
+
+```
+🖥️ SERVER APPLICATION
+      ↓
+⚙️ SERVER KERNEL / CPU
+      ↓
+🌍 NETWORK / INTERNET
+      ↓
+📡 ETHERNET CABLE / WI-FI
+      ↓
+🌐 NETWORK INTERFACE CARD (NIC)
+      ↓
+🧩 PCIe BUS
+      ↓
+🔌 NETWORK DRIVER
+      ↓
+🐧 OPERATING SYSTEM / KERNEL
+      ↓
+⚙️ CPU
+      ↓
+🖥️ RECEIVING APPLICATION
+```
+
+## 🧠 3. Important Concepts
+
+- **System Calls:** Applications request network services from the operating system through APIs and system calls.
+- **Kernel:** Manages sockets, protocol processing, routing and packet transmission.
+- **Driver:** Acts as the communication interface between the OS and network hardware.
+- **DMA (Direct Memory Access):** Allows the NIC to transfer packet data to or from system memory with limited CPU involvement.
+- **NIC:** Transmits and receives Ethernet frames.
+- **Interrupts:** Notify the CPU that hardware events or received data need attention (although modern NICs also use polling mechanisms).
+
+> [!important] Key Takeaway The application does not communicate directly with the network cable. Data passes through multiple software and hardware layers before becoming electrical, optical or radio signals.
+> 
+> 📤 **Application → CPU → Kernel → Driver → NIC → Network**
+> 
+> 📥 **Network → NIC → Driver → Kernel → CPU → Application**

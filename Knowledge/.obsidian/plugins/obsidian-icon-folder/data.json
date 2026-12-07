@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiBinary",
+      "LiBlocks",
       "LiCodeXml",
       "LiFence",
-      "LiHardDrive",
-      "LiRoad",
-      "LiGamepad2"
+      "LiHardDrive"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -249,7 +249,7 @@
   "Programming notes/Computer Science/Networking/Fundamentals": "LiRocket",
   "Programming notes/Computer Science/Networking/Fundamentals/Analyzing network.md": "LiChartNetwork",
   "Programming notes/Computer Science/Networking/Fundamentals/ARP.md": "LiLocate",
-  "Programming notes/Computer Science/Networking/Fundamentals/OSI model.md": "FabOsi",
+  "Programming notes/Computer Science/Networking/Fundamentals/OSI model.md": "LiBlocks",
   "Programming notes/Computer Science/Networking/Fundamentals/Search engine.md": "LiSearch",
   "Programming notes/Computer Science/Networking/Fundamentals/URL structure.md": "LiLink",
   "Programming notes/Computer Science/Linux/Ethnical hacking/Utilities": "LiGraduationCap",
@@ -283,8 +283,6 @@
   "Programming notes/Assembly/Notes/Processor/GPU/GPU and MEMORY.md": "LiGpu",
   "Programming notes/Assembly/Notes/Processor/CPU/von Neumann architecture.md": "LiConstruction",
   "Programming notes/Assembly/Notes/Memory/RAM": "LiMemoryStick",
-  "Programming notes/Assembly/Notes/Memory/RAM/RAM UNIT.md": "LiMemoryStick",
-  "Programming notes/Assembly/Notes/Memory/RAM/RAM MEMORY.md": "LiMemoryStick",
   "Programming notes/Assembly/Notes/Components/Ports.md": "LiHdmiPort",
   "Programming notes/Assembly/Notes/Motherboard": "LiCircuitBoard",
   "Programming notes/Assembly/Notes/Motherboard/Advices": "LiBrain",
@@ -317,5 +315,8 @@
   "Programming notes/Computer Science/Programming/Python/pygame": "LiGamepad2",
   "Programming notes/Computer Science/Programming/Python/pygame/basics.md": "LiRoad",
   "Programming notes/Assembly/Utilities/Linux HDD recovery.pdf": "LiHardDrive",
-  "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/bcrypt node.js.md": "LiCodeXml"
+  "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/bcrypt node.js.md": "LiCodeXml",
+  "Programming notes/Assembly/Notes/Memory/RAM/Types.md": "LiMemoryStick",
+  "Programming notes/Assembly/Notes/Memory/RAM/Definition.md": "LiMemoryStick",
+  "Programming notes/Computer Science/Linux/Ethnical hacking/Rolling codes.md": "LiBinary"
 }

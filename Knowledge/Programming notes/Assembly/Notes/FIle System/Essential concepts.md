@@ -101,6 +101,7 @@ A disk might contain:
 - A recovery partition.
 - A data partition.
 
+![[Pasted image 20261207192555.png|468]]
 ### 📦 Volume
 
 A storage area that an operating system can use, usually with a file system.

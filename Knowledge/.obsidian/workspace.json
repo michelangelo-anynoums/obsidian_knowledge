@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "610eb6a4106d53f2",
+        "id": "4afd5d54b32434b9",
         "type": "tabs",
         "children": [
           {
-            "id": "bf6d14a6921c61b5",
+            "id": "41e536cb8ae67968",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Programming notes/Computer Science/Linux/Ethnical hacking/Rolling codes.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Rolling codes"
             }
           }
         ]
@@ -175,6 +179,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Programming notes/Computer Science/Linux/Ethnical hacking/Rolling codes.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -218,18 +223,26 @@
       "graph:Open graph view": false
     }
   },
-  "active": "bf6d14a6921c61b5",
+  "active": "05c5467a3805d651",
   "lastOpenFiles": [
+    "Programming notes/Computer Science/Other/Images/Images_1/Pasted image 20261207194457.png",
+    "Prompt AI.md",
+    "Programming notes/Computer Science/Linux/Ethnical hacking/Rolling codes.md",
+    "Programming notes/Assembly/Notes/Components/Network.md",
+    "Programming notes/Computer Science/Networking/Fundamentals/ARP.md",
+    "Programming notes/Computer Science/Networking/Fundamentals/URL structure.md",
+    "Programming notes/Computer Science/Networking/Fundamentals/OSI model.md",
+    "Programming notes/Assembly/Notes/FIle System/Essential concepts.md",
+    "Programming notes/Assembly/Images/Pasted image 20261207192555.png",
+    "Programming notes/Assembly/Notes/Memory/Storage.md",
+    "Programming notes/Assembly/Notes/Memory/RAM/Types.md",
+    "Programming notes/Assembly/Notes/Memory/RAM/Definition.md",
     "General notes/Astronomy/Space and galaxies.md",
     "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/bcrypt node.js.md",
-    "Prompt AI.md",
     "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries.md",
     "Programming notes/Assembly/Images/Pasted image 20261207170622.png",
-    "Programming notes/Assembly/Notes/Memory/Storage.md",
     "Programming notes/Assembly/Images/Pasted image 20261207171603.png",
     "Programming notes/Assembly/Images/Pasted image 20261207170716.png",
-    "Programming notes/Assembly/Notes/Memory/RAM/RAM UNIT.md",
-    "Programming notes/Assembly/Notes/Memory/RAM/RAM MEMORY.md",
     "Programming notes/Assembly/Notes/Motherboard/Motherboard.md",
     "Programming notes/Computer Science/Programming/Python/pygame/basics.md",
     "Programming notes/Computer Science/Programming/Python/pygame",
@@ -243,13 +256,6 @@
     "Programming notes/Computer Science/Linux/Kali Linux/Kali Tools/Tools/Aircrack-ng Suite.md",
     "Programming notes/Computer Science/Linux/Ethnical hacking/Wi-Fi hacking/Setup and references.md",
     "Programming notes/Computer Science/Linux/Kali Linux/Kali Tools/Tools/find.md",
-    "Programming notes/Assembly/Notes/Fundamentals/Operating System/Interrupts.md",
-    "Programming notes/Assembly/Notes/Fundamentals/Operating System/Software.md",
-    "Programming notes/Assembly/Notes/Fundamentals/Operating System/Kernel.md",
-    "Programming notes/Assembly/Notes/Fundamentals/Operating System/Boot process.md",
-    "Programming notes/Assembly/Notes/Fundamentals/Operating System/USB enumeration.md",
-    "Programming notes/Assembly/Notes/Fundamentals/Operating System/Operating system.md",
-    "Programming notes/Assembly/Notes/Fundamentals/Computer functionality.md",
     "Programming notes/Assembly/Images/Pasted image 20261206123857.png",
     "Programming notes/Assembly/Notes/Fundamentals/Operating System",
     "Programming notes/Computer Science/Digitalizacion/Libro digitalización.pdf",
@@ -258,7 +264,6 @@
     "Programming notes/Assembly/Images/Pasted image 20261206100334.png",
     "Programming notes/Assembly/Images/Pasted image 20261206095736.png",
     "Programming notes/Assembly/Images/Pasted image 20261206095514.png",
-    "Programming notes/Assembly/Images/Pasted image 20261206095434.png",
     "Programming notes/Assembly/Notes/Memory/RAM",
     "Programming notes/Assembly/Utilities/Linux HDD recovery.pdf",
     "Programming notes/Assembly/Notes/Processor/GPU",
