@@ -110,7 +110,7 @@ LCD panels use liquid crystals to control how light passes through the display.
 > [!important] **YouTube reference:** [PC components explained](https://www.youtube.com/watch?v=YxcTBB6_bws)
 
 
-## ⚙️ CPU — Central Processing Unit [[CPU term]]
+## ⚙️ CPU — Central Processing Unit [[Processing unit]]
 
 The CPU executes instructions and performs general-purpose computations.
 
@@ -152,7 +152,7 @@ The motherboard connects the computer's components and allows them to communicat
 
 ---
 
-## 🧠 RAM — Random Access Memory [[RAM]]
+## 🧠 RAM — Random Access Memory [[RAM UNIT]]
 
 RAM temporarily stores data and instructions that the system is actively using.
 
@@ -211,7 +211,7 @@ Storage retains files, applications, and the operating system when the computer 
 
 ---
 
-## 🎮 GPU — Graphics Processing Unit [[GPU & memory]]
+## 🎮 GPU — Graphics Processing Unit [[GPU and MEMORY]]
 
 The GPU processes graphics and performs parallel computations.
 

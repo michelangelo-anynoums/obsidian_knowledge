@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "b3df6aee94ce7f09",
+        "id": "610eb6a4106d53f2",
         "type": "tabs",
         "children": [
           {
-            "id": "9c324eced69d2947",
+            "id": "bf6d14a6921c61b5",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -29,6 +29,7 @@
       {
         "id": "5e8ae01a88258df9",
         "type": "tabs",
+        "dimension": 70.79889807162535,
         "children": [
           {
             "id": "05c5467a3805d651",
@@ -76,10 +77,27 @@
             }
           }
         ]
+      },
+      {
+        "id": "d37c9a4c96581832",
+        "type": "tabs",
+        "dimension": 29.201101928374655,
+        "children": [
+          {
+            "id": "9b90107e053f4930",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 326.9513740539551
+    "width": 286.6453514099121
   },
   "right": {
     "id": "d114518bb66c4b1d",
@@ -88,6 +106,7 @@
       {
         "id": "64d496c7087c5fe9",
         "type": "tabs",
+        "dimension": 52.48041775456919,
         "children": [
           {
             "id": "ae17e86213a14804",
@@ -156,7 +175,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/express-session node.js.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -164,7 +182,15 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
-          },
+          }
+        ],
+        "currentTab": 4
+      },
+      {
+        "id": "bbd5ffa7a0087141",
+        "type": "tabs",
+        "dimension": 47.51958224543081,
+        "children": [
           {
             "id": "32581033c683b8aa",
             "type": "leaf",
@@ -175,71 +201,70 @@
               "title": "Calendar"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 297.9444580078125
+    "width": 334.39263916015625
   },
   "left-ribbon": {
     "hiddenItems": {
       "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "graph:Open graph view": false
     }
   },
-  "active": "05c5467a3805d651",
+  "active": "bf6d14a6921c61b5",
   "lastOpenFiles": [
-    "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries.md",
-    "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/express-session node.js.md",
+    "General notes/Astronomy/Space and galaxies.md",
+    "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/bcrypt node.js.md",
     "Prompt AI.md",
-    "Programming notes/Assembly/Notes/Memory/RAM.md",
-    "Programming notes/Assembly/Notes/Memory/Memory.md",
-    "Programming notes/Computer Science/Database/Creación/Apuntes_RA3_Consultas.pdf",
-    "Programming notes/Assembly/Notes/Motherboard & utilites/Motherboard.md",
-    "Programming notes/Computer Science/Database/Creación/Unconfirmed 238512.crdownload",
-    "Programming notes/Assembly/Notes/Processor/CPU architectures.md",
-    "Programming notes/Assembly/Notes/Processor/CPU term.md",
-    "Programming notes/Assembly/Notes/Processor/GPU & memory.md",
-    "Programming notes/Assembly/Notes/Processor/Von Neumann architecture.md",
-    "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/connect-sqlite3 node.js.md",
-    "Programming notes/Computer Science/Programming/JavaScript/Backend/Express/Express template.md",
-    "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/better-sqlite3 node.js.md",
-    "Programming notes/Assembly/Computer Hardware Roadmap.md",
-    "Programming notes/Assembly/Notes/Motherboard & utilites/Thermal Paste theory.md",
-    "Programming notes/Assembly/Notes/Memory/Linux_HDD_Recovery_Field_Guide.pdf",
+    "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries.md",
+    "Programming notes/Assembly/Images/Pasted image 20261207170622.png",
     "Programming notes/Assembly/Notes/Memory/Storage.md",
-    "Programming notes/Assembly/Images/imgupscaler-enhanced.png",
-    "Programming notes/Assembly/Images/Pasted image 20261130131916.png",
-    "Programming notes/Assembly/Images/Pasted image 20261130131813.png",
-    "Programming notes/Assembly/Notes/Fundamentals/Operation system.md",
-    "Programming notes/Assembly/Presentations/Practice/Conversiones_binarios.pdf",
-    "Programming notes/Assembly/Presentations/Practice/B1T2_Actividades_Microprocesador.pdf",
-    "Programming notes/Assembly/Presentations/Practice/Memoria_conceptos.pdf",
-    "Programming notes/Assembly/Presentations/Practice/UT2 - Práctica 1.pdf",
-    "Programming notes/Assembly/Notes/FIle System/Essential concepts.md",
-    "Programming notes/Assembly/Notes/Processor/Chip & Chipset.md",
-    "Programming notes/Computer Science/Networking/Networking basics.md",
-    "Programming notes/Assembly/Notes/Fundamentals",
-    "Programming notes/Assembly/Notes/Fundamentals/Algorithms.md",
-    "General notes/Spanish/palabras o frases.md",
-    "Programming notes/Computer Science/Programming/JavaScript/Backend/Node.js/Libraries/multer node.js.md",
-    "Programming notes/Computer Science/Programming/Java/Java Execution.md",
-    "Programming notes/Computer Science/Networking/Fundamentals/ARP.md",
-    "Programming notes/Computer Science/Other/Images/Images_2/Pasted image 20261128102150.png",
+    "Programming notes/Assembly/Images/Pasted image 20261207171603.png",
+    "Programming notes/Assembly/Images/Pasted image 20261207170716.png",
+    "Programming notes/Assembly/Notes/Memory/RAM/RAM UNIT.md",
+    "Programming notes/Assembly/Notes/Memory/RAM/RAM MEMORY.md",
+    "Programming notes/Assembly/Notes/Motherboard/Motherboard.md",
+    "Programming notes/Computer Science/Programming/Python/pygame/basics.md",
+    "Programming notes/Computer Science/Programming/Python/pygame",
+    "Programming notes/Assembly/Notes/Components/PSU.md",
+    "Programming notes/Assembly/Utilities/Data recovery.md",
+    "Programming notes/Assembly/Notes/Fundamentals/Hypervisor.md",
+    "Programming notes/Computer Science/Linux/Ethnical hacking/Utilities/Cracking .p12 certs.md",
+    "Programming notes/Computer Science/Linux/Kali Linux/Kali Tools/Tools/Crunch.md",
+    "Programming notes/Computer Science/Linux/Kali Linux/Kali Tools/Tools/Hashcat.md",
+    "Programming notes/Computer Science/Programming/Python/Libraries/encode and decode methods.md",
+    "Programming notes/Computer Science/Linux/Kali Linux/Kali Tools/Tools/Aircrack-ng Suite.md",
     "Programming notes/Computer Science/Linux/Ethnical hacking/Wi-Fi hacking/Setup and references.md",
-    "Programming notes/Computer Science/Linux/Ethnical hacking/Utilities",
-    "Programming notes/Computer Science/Other/Images/Images_2/Pasted image 20261128101751.png",
-    "Programming notes/Computer Science/Other/Images/Images_2/Pasted image 20261128101654.png",
-    "Programming notes/Computer Science/Networking/Fundamentals",
-    "Programming notes/Computer Science/Other/Images/Images_2/Pasted image 20261128082833.png",
-    "Programming notes/Computer Science/Other/Images/Images_2/Pasted image 20261127132616.png",
-    "Programming notes/Computer Science/Other/Images/Images_2/Pasted image 20261127130504.png",
-    "Programming notes/Assembly/Images/Pasted image 20261127115952.png"
+    "Programming notes/Computer Science/Linux/Kali Linux/Kali Tools/Tools/find.md",
+    "Programming notes/Assembly/Notes/Fundamentals/Operating System/Interrupts.md",
+    "Programming notes/Assembly/Notes/Fundamentals/Operating System/Software.md",
+    "Programming notes/Assembly/Notes/Fundamentals/Operating System/Kernel.md",
+    "Programming notes/Assembly/Notes/Fundamentals/Operating System/Boot process.md",
+    "Programming notes/Assembly/Notes/Fundamentals/Operating System/USB enumeration.md",
+    "Programming notes/Assembly/Notes/Fundamentals/Operating System/Operating system.md",
+    "Programming notes/Assembly/Notes/Fundamentals/Computer functionality.md",
+    "Programming notes/Assembly/Images/Pasted image 20261206123857.png",
+    "Programming notes/Assembly/Notes/Fundamentals/Operating System",
+    "Programming notes/Computer Science/Digitalizacion/Libro digitalización.pdf",
+    "Programming notes/Assembly/Images/how-do-speakers-work-animated-diagram.gif",
+    "Programming notes/Assembly/Images/Pasted image 20261206100347.png",
+    "Programming notes/Assembly/Images/Pasted image 20261206100334.png",
+    "Programming notes/Assembly/Images/Pasted image 20261206095736.png",
+    "Programming notes/Assembly/Images/Pasted image 20261206095514.png",
+    "Programming notes/Assembly/Images/Pasted image 20261206095434.png",
+    "Programming notes/Assembly/Notes/Memory/RAM",
+    "Programming notes/Assembly/Utilities/Linux HDD recovery.pdf",
+    "Programming notes/Assembly/Notes/Processor/GPU",
+    "Programming notes/Assembly/Notes/Processor/CPU",
+    "Programming notes/Assembly/Presentations/UT2. Componentes de un Sistema Informático.pdf",
+    "Programming notes/Assembly/Presentations/UT3. Introducción a los Sistemas Operativos.pdf",
+    "Programming notes/Assembly/Presentations/UT4. Instalación de Linux.pdf"
   ]
 }

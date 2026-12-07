@@ -25,6 +25,8 @@ Imagine shaking one end of a rope.
 - The rope moves **up and down** (**time**).
 - The wave also travels along the rope (**space**).
 
+> [!important] **Types of oscillators:** [Explained!](https://www.youtube.com/watch?v=nBzeYBIFjt0)
+
 ![[Pasted image 20260723122405.png]]
 
 ---
@@ -112,63 +114,3 @@ where:
 
 ---
 
-# **Resolved Examples**
-
-## **Example 1**
-
-A wave has a **period of 0.5 s**.
-
-**Find the frequency.**
-
-**Solution**
-
-Formula:
-
-$$f=1 / T$$
-
-Substitute:
-
-f=10.5=2 Hz
-
-**Answer:** **2 Hz**
-
----
-
-## **Example 2**
-
-A wave has:
-
-- **f = 4 Hz**
-- **λ = 2 m**
-
-Find the **wave speed**.
-
-**Solution**
-
-Formula:
-
-$$v=fλ$$
-
-Substitute:
-
-v=4×2=8 m/s
-
-**Answer:** **8 m/s**
-
----
-
-## **Example 3**
-
-The highest point of a wave is **0.25 m** above the rest position.
-
-Find the **amplitude**.
-
-**Solution**
-
-The amplitude is simply the maximum displacement.
-
-A=0.25 m
-
-**Answer:** **0.25 m**
-
----

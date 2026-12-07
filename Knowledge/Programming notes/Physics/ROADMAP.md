@@ -1,21 +1,6 @@
 # 🧭 Physics for Cybersecurity & Programming
 
 > This note covers only the physics needed to understand computers, networking, electronics, and signals at a deep technical level.
-
-> **Prompt**: Hi, I just wondered, if you could please help me. 
->
-I learn physics and computer science and I need to write simple, short and well explained notes about this topic. Please it should be in "WRITING" mode. 
-> 
-> Use simple words and easy sentences. Maintain the shortness and important ideas of the texts. Highlight important words or phrases using Obsidian rules. Please, include easy and simple examples + some physics equations with readable formulas.
-> PLEASE: Include 2-3 simple and easy RESOLVED example about current topic to be able to practice.
-> 
-> **Topic: (just give a breve answer to each point/topic)**
-> 
-> __1.1 Units - SI units (meters, seconds, amps, volts) - Derived units (Hz, ohm, joule, watt) - Why computers rely on standardized units.__ 
-> 
-> Thanks a lot. Thanks.
-
-
 ---
 
 # 1. Measurement & Scientific Thinking

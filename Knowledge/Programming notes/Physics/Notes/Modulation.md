@@ -1,144 +1,109 @@
-# 6.6 Modulation
+# 📡 6.6 Modulation
 
-## **What is Modulation?**
+## What is Modulation?
 
-> [!important] **Modulation** is the process of **adding information to a wave** so it can be transmitted.
+> [!info] Definition **Modulation** is the process of changing a **carrier wave** to transmit information over a communication channel.
 
-A **carrier wave** is changed to carry information such as:
+The information can include:
 
-- Sound.
-- Data.
-- Images.
+- Audio (sound and music).
+- Video and images.
+- Digital data.
 
-**Example:**  
-A radio station uses a carrier wave to send music through the air.
+**Example:** A radio station uses radio waves to transmit music wirelessly.
 
 ![[Pasted image 20261018151306.png|576]]
 
 ---
 
-# **Why is Modulation Used?**
+## Why is Modulation Used?
 
-Modulation helps signals:
+Modulation allows signals to:
 
-- Travel **long distances**.
-- Reduce **interference**.
+- Travel over long distances.
+- Reduce the effects of interference.
 - Share communication channels.
+- Transmit information wirelessly.
 
-It is used in:
+**Common applications:**
 
-- **Radio**
-- **Wi-Fi**
-- **Mobile networks**
-- **Bluetooth**
+- Radio and television.
+- Wi-Fi.
+- Mobile networks (4G/5G).
+- Bluetooth.
+- Satellite communication.
 
 ![[Pasted image 20261018151358.png]]
 
 ---
 
-# **AM (Amplitude Modulation)**
+## Types of Modulation
 
-In **AM**, the **amplitude** of the wave changes.
+### 1. AM – Amplitude Modulation
 
-- The **height** of the wave carries the information.
-- The **frequency stays constant**.
+Changes the **amplitude (height)** of the carrier wave.
 
-**Example:**
+- Amplitude changes.
+- Frequency remains constant.
 
-AM radio changes the amplitude of radio waves to send audio.
+**Example:** AM radio broadcasting.
 
----
+### 2. FM – Frequency Modulation
 
-# **FM (Frequency Modulation)**
+Changes the **frequency (number of cycles per second)** of the carrier wave.
 
-In **FM**, the **frequency** of the wave changes.
+- Frequency changes.
+- Amplitude remains constant.
 
-- The **number of waves per second changes**.
-- The **amplitude stays constant**.
+**Example:** FM radio broadcasting.
 
-**Example:**
+> [!tip] AM vs FM FM is generally more resistant to noise and interference than AM, often resulting in better audio quality.
 
-FM radio changes the frequency of radio waves to send music.
+### 3. Digital Modulation
 
-FM usually has:
+Uses digital data (**0s and 1s**) to modify a carrier wave.
 
-- Better sound quality.
-- Less noise.
+Common techniques include:
 
----
+- **ASK** – Amplitude Shift Keying.
+- **FSK** – Frequency Shift Keying.
+- **PSK** – Phase Shift Keying.
+- **QAM** – Quadrature Amplitude Modulation.
 
-# **Digital Modulation**
+**Used in:**
 
-**Digital modulation** sends information using **binary data**:
-
-0 and 1
-
-The wave is changed to represent digital information.
-
-Used in:
-
-- **Wi-Fi**
-- **4G/5G**
-- **Bluetooth**
-- **Satellite communication**
+- Wi-Fi.
+- Bluetooth.
+- 4G/5G networks.
+- Satellite communications.
 
 ![[Pasted image 20261018151519.png]]
 
 ---
 
-# **Important Ideas**
+## Important Concepts
 
-- **Modulation** = encoding information into a wave.
-- **AM** changes **amplitude**.
-- **FM** changes **frequency**.
-- **Digital modulation** sends **binary data**.
-- Modulation allows modern **wireless communication**.
+|Term|Meaning|
+|---|---|
+|Carrier Wave|Wave used to transport information|
+|Modulation|Changing a carrier wave to encode information|
+|Amplitude|Height or strength of a wave|
+|Frequency|Number of cycles per second (Hz)|
+|Phase|Position of a wave within its cycle|
+|Demodulation|Extracting the original information from a modulated signal|
 
----
-
-# **Resolved Examples**
-
-## **Example 1**
-
-A radio signal changes the **height of its waves** to send information.
-
-**Which modulation is used?**
-
-**Solution**
-
-Changing the wave height means changing the **amplitude**.
-
-**Answer:** **AM (Amplitude Modulation).**
+> [!abstract] Key Takeaways
+> 
+> - **Modulation** = encoding information into a carrier wave.
+> - **AM** = changes amplitude.
+> - **FM** = changes frequency.
+> - **Digital modulation** = encodes digital data.
+> - **Demodulation** = recovers transmitted information.
+> 
+> Modulation is essential for modern wireless communication.
 
 ---
 
-## **Example 2**
+## 🔗 References & Further Learning
 
-A radio station changes the number of wave cycles per second to send information.
-
-**Which modulation is used?**
-
-**Solution**
-
-The number of cycles per second is the **frequency**.
-
-**Answer:** **FM (Frequency Modulation).**
-
----
-
-## **Example 3**
-
-A Wi-Fi signal sends information as groups of **0s and 1s**.
-
-**Which type of modulation is used?**
-
-**Solution**
-
-Wi-Fi uses digital information.
-
-**Answer:** **Digital modulation.**
-
-I’ll continue using this **WRITING mode format** for the next topics.
-
----
-
+- [Modulation Types – YouTube](https://www.youtube.com/watch?v=7GH0iQUNMbI)

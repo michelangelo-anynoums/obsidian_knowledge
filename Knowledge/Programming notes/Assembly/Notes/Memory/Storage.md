@@ -4,6 +4,8 @@
 
 > [!abstract] 📚 Storage Types — Explained! [Watch the video](https://www.youtube.com/watch?v=1vO9l1idWac)
 
+> [!abstract] **Every type of Hard Drive: ** [Explained!](https://www.youtube.com/watch?v=LqWvnzgXBhc)
+
 ![[Pasted image 20260719112100.png|630]]
 
 ---
@@ -11,6 +13,8 @@
 ## 🧲 1. HDD (Hard Disk Drive)
 
 An **HDD** is a storage device that uses **magnetic technology** to store data on spinning disks (platters).
+
+> [!important] **Every HDD component: ** [Explained!](https://www.youtube.com/watch?v=dR832eyZ96o)
 
 ### ⚙️ Key Characteristics
 
@@ -65,6 +69,11 @@ SSDs store data by **trapping electrical charges (electrons) inside tiny memory 
 
 However, NAND flash memory has a limited number of write/erase cycles.
 
+![[Pasted image 20261207170622.png|389]]
+
+![[Pasted image 20261207170716.png|478]]
+
+![[Pasted image 20261207171603.png|489]]
 #### 🔬 Why Does NAND Flash Wear Out?
 
 1. ⚡ **Electron movement:** Writing and erasing data moves electrons through a thin insulating layer.
@@ -136,33 +145,4 @@ The main difference is the **interface and communication protocol**:
 > **Remember:** HDDs store data magnetically, whereas SSDs store data electronically using NAND flash memory.
 
 ---
-
-# 💻 USB Ports – Differences
-
-> [!important] **USB (Universal Serial Bus)** is a standard interface used to connect devices and transfer data and power.
-
-## 🔌 USB Port Types
-
-- **USB-A** – Traditional rectangular connector.
-- **USB-B** – Commonly used for printers and other peripherals.
-- **USB-C** – Modern, reversible connector supporting data, charging, and video.
-
-![[Pasted image 20261130131916.png|399]]
-
-## ⚡ USB Versions
-
-- **USB 2.0** – Up to 480 Mbps
-- **USB 3.0** – Up to 5 Gbps
-- **USB 3.1** – Up to 10 Gbps
-- **USB 3.2** – Up to 20 Gbps
-- **USB4** – Up to 40 Gbps or more, depending on the version.
-
-> [!tip] **Remember** USB connector type (A, B, C) is different from USB version (2.0, 3.0, 3.2, USB4). The connector shape does not necessarily indicate its speed.
-
-![[Pasted image 20261130131813.png|502]]
-
----
-
-
-🎥 **Video reference:** [USB Ports Explained](https://www.youtube.com/watch?v=nBuww59lvHM)
 

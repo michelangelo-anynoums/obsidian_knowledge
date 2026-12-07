@@ -10,6 +10,8 @@
 
 > [!question] **Wi-Fi** is a wireless networking technology that allows devices to exchange data over radio waves without physical cables. It follows the **IEEE 802.11 standards** and enables devices to connect to a local network and access the internet.
 
+
+
 ### 🔄 How does it conceptually work?
 
 `Client → Router / Access Point → Internet Provider (ISP) → Server`
@@ -18,6 +20,7 @@ The **client** (laptop or phone) sends data wirelessly to the router or access p
 
 ![[Pasted image 20261023064813.png|604]]
 
+> [!abstract] **3D animation:** [Watch video](https://www.youtube.com/watch?v=Lv8aTcYV_MI)
 #### 💻 Cybersecurity tools worth knowing
 
 ![[Pasted image 20261128101654.png|573]]
@@ -35,8 +38,11 @@ The **client** (laptop or phone) sends data wirelessly to the router or access p
 
 > 💡 **Key idea:** Wi-Fi provides the wireless connection, while security protocols protect the data transmitted across it.
 
-> [!question] *Wi-Fi security protocols*: [explained!](https://www.youtube.com/watch?v=r_At4vSoVI4)
+> [!question] *Wi-Fi security protocols*: [Explained!](https://www.youtube.com/watch?v=r_At4vSoVI4)
 
+> [!warning] **Every router feature:** [Explained!](https://www.youtube.com/watch?v=rjcMe9GxMmM)
+
+> [!question] *Wi-Fi Generations*: [Explained!](https://www.youtube.com/watch?v=D_7OuxvKYLQ)
 
 ## 🛠️ Useful Tools
 
@@ -48,15 +54,13 @@ These tools are commonly used to observe Wi-Fi networks, capture wireless traffi
 
 > [!important] **Note reference:** [[Cybersecurity hands-on course]]
 
-> [!fire] **Theory psychics:** [[Wireless Fundamentals]]
+> [!lesson] **Theory psychics:** [[Wireless Fundamentals]]
 
-> [!theory] **Aicrack-ng Suite:** [[Aircrack-ng Suite]]
+> [!lesson] **Aicrack-ng Suite:** [[Aircrack-ng Suite]]
 
 > [!lesson] **mdk4 tool**: [[mdk4 tool]]
 
 > [!important] **Detecting deauthentication packets in Wireshark: ** [[Detect deauthentication attacks]]
-
-> [!question] *Wi-Fi Generations*: [explained!](https://www.youtube.com/watch?v=D_7OuxvKYLQ)
 
 - **Wireshark** – Network packet analyzer.
     
@@ -64,17 +68,6 @@ These tools are commonly used to observe Wi-Fi networks, capture wireless traffi
     
 - **Kismet** – Wireless network detector and monitoring tool.
     
-
-
-📖 Official links:
-
-- Wireshark → [https://www.wireshark.org/](https://www.wireshark.org/)
-    
-- Aircrack-ng → [https://www.aircrack-ng.org/](https://www.aircrack-ng.org/)
-    
-- Kismet → [https://www.kismetwireless.net/](https://www.kismetwireless.net/)
-    
-
 ---
 
 ### 🔍 Reconnaissance Tools
@@ -117,6 +110,8 @@ These Alfa adapters are popular because they support monitor mode and packet cap
 
 
 ## 🤝 The 4-Way Handshake
+
+> [!important] **The 4-Way Handshake:** [Explained!](https://youtu.be/Yf-Qx8Bm01o)
 
 > [!question] When you connect your phone or laptop to a Wi-Fi network, the device and the router must first make sure they both know the correct Wi-Fi password.
 

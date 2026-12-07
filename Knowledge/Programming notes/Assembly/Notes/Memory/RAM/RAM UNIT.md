@@ -2,9 +2,15 @@
 
 ## 1. Overview
 
+![[Pasted image 20261022062534.png|508]]
+
+> [!info] Video Explanation [RAM Explained!](https://youtu.be/7dS92ADkezk)
+
+> [!abstract] **Types of RAM:** [Explained!](https://www.youtube.com/watch?v=rDhzzuDV1Ck)
+
 **RAM (Random Access Memory)** is the computer's **primary volatile memory**, responsible for temporarily storing data, instructions, and programs that the **CPU (Central Processing Unit)** needs to access quickly.
 
-> Unlike a storage device (SSD or HDD), RAM provides extremely fast access to information, allowing the processor to work efficiently without constantly retrieving data from permanent storage.
+> [!warning] Unlike a storage device (SSD or HDD), RAM provides extremely fast access to information, allowing the processor to work efficiently without constantly retrieving data from permanent storage.
 ### ⚙️ How RAM Works
 
 When you open a program or run an application:
@@ -18,11 +24,7 @@ When you open a program or run an application:
 
 > [!abstract] Related Concepts
 > 
-> - [[Memory]]
-
-![[Pasted image 20261022062534.png|508]]
-
-> [!info] Video Explanation [RAM Explained!](https://youtu.be/7dS92ADkezk)
+> - [[RAM MEMORY]]
 
 ---
 

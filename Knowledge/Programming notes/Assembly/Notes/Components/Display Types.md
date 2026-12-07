@@ -2,9 +2,13 @@
 
 > [!abstract] Overview A computer display converts visual information into images using different technologies. These technologies affect picture quality, contrast, color accuracy, brightness, response time, and power consumption.
 
-> [!important] **YouTube reference:** [Display types explained](https://www.youtube.com/watch?v=YoMKsMOBflA)
+> [!important] **YouTube reference 1:** [Display types explained](https://www.youtube.com/watch?v=YoMKsMOBflA)
+
+> [!important] **YouTube reference 2:** [Display types explained](https://www.youtube.com/watch?v=02WxFmHmQOk)
+
 
 > [!fire] *How does it work?* [Explained!](https://www.youtube.com/watch?v=xAMhX3Drq14)
+
 
 ## 🧩 Understanding Display Technology
 

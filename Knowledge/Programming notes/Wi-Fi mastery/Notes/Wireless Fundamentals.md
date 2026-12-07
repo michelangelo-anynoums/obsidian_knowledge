@@ -3,7 +3,7 @@
 
 # Wireless Fundamentals — Day 8: RF Fundamentals
 
-**Reference: **[[Wave Basics]]
+> [!important] **Reference: **[[Wave Basics]]
 
 ## Radio Waves
 
@@ -83,9 +83,10 @@ The **RF (Radio Frequency) spectrum** is the range of frequencies used for wirel
 
 ![[Pasted image 20260721130807.png|361]]
 
-An **antenna** is a simple metal device that sends and receives radio waves.  Think of it as a bridge that changes electricity from a wire into invisible waves that travel through the air (like Wi-Fi or radio signals), and changes those waves back into electricity so your device can use them. Without antennas, phones, radios, and TVs could not work wirelessly.
+> [!important] An **antenna** is a simple metal device that sends and receives radio waves. 
+> Think of it as a bridge that changes electricity from a wire into invisible waves that travel through the air (like Wi-Fi or radio signals), and changes those waves back into electricity so your device can use them. Without antennas, phones, radios, and TVs could not work wirelessly.
 
-**For reference:** https://youtu.be/ZaXm6wau-jc
+> [!abstract] **For reference:** https://youtu.be/ZaXm6wau-jc
 
 ![[Pasted image 20260721125548.png]]
 
@@ -173,8 +174,9 @@ A **dish antenna** uses a curved, bowl-shaped reflector to **focus radio wav
 
 ## Heinrich Hertz
 
-![[Pasted image 20260720140647.png|200]]
+![[Pasted image 20260720140647.png|277]]
 
+> **For reference:**
 https://youtu.be/FWCN_uI5ygY
 https://youtu.be/9gDFll6Ge7g
 
@@ -190,7 +192,7 @@ https://youtu.be/9gDFll6Ge7g
 
 **1 Hertz (Hz) = 1 cycle per second**
 
-![[300px-Electromagnetic_induction_-_solenoid_to_loop_-_animation 1.gif|406]]
+![[300px-Electromagnetic_induction_-_solenoid_to_loop_-_animation 1.gif|379]]
 
 ![[Pasted image 20260720141739.png|378]]
 
@@ -203,7 +205,7 @@ https://youtu.be/9gDFll6Ge7g
 
 **James Clerk Maxwell** was a Scottish physicist who unified electricity, magnetism, and light into a single framework known as **electromagnetism**.  His most significant achievement was formulating **Maxwell's Equations**, a set of four laws describing how electric and magnetic fields interact and propagate as waves.
 
-![[Pasted image 20260721130336.png|321]]
+![[Pasted image 20260721130336.png|194]]
 
 
 

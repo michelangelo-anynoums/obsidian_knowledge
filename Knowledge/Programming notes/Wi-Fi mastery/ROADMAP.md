@@ -2,48 +2,13 @@
 
 ---
 
-> **Prompt**: Hi, I just wondered, if you could please help me. 
->
-I learn physics and computer science and I need to write simple, short and well explained notes about this topic. Please it should be in "WRITING" mode. 
-> 
-> Use simple words and easy sentences. Maintain the shortness and important ideas of the texts. Highlight important words or phrases using Obsidian rules.
-> 
-> **Topic: (just give a breve answer to each point/topic)**
-> 
-> ### Networking Basics
-Learn: - What is a network? - LAN vs WAN - Internet - Clients - Servers - Network topologies
-> 
-> Thanks a lot. Thanks.
-
----
-
-## Study Strategy
-
-Each day:
-
-- 45–90 minutes
-    
-- Read theory (30 min)
-    
-- Watch demonstrations (15–30 min)
-    
-- Take notes (15 min)
-    
-- Draw diagrams from memory
-    
-
-Goal:  
-By Day 30, understand Wi-Fi well enough to analyze captures, understand WPA2/WPA3, identify wireless attacks, and communicate with network engineers.
-
----
-
 # WEEK 1
 
 ## Networking Foundations for Wireless
 
 ### Day 1
 
-### Networking Basics [[Programming notes/WiFi mastery/Notes/Networking Basics]]
+### Networking Basics [[Programming notes/Wi-Fi mastery/Notes/Networking Basics|Networking Basics]]
 
 Learn:
 
@@ -585,31 +550,3 @@ You don't need expert-level RF math.
 Just understand the concepts.
 
 ---
-
-### Day 30
-
-### Final Integration Day
-
-Create a mind map containing:
-
-Networking  
-↓  
-Wireless Fundamentals  
-↓  
-802.11 Architecture  
-↓  
-Management Frames  
-↓  
-Authentication  
-↓  
-WPA2/WPA3  
-↓  
-Enterprise Authentication  
-↓  
-Attacks  
-↓  
-Detection  
-↓  
-Defense
-
-If you can explain that entire flow without notes, you have a solid cybersecurity-level understanding of Wi-Fi.

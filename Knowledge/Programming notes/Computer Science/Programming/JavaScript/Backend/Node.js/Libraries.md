@@ -60,7 +60,7 @@
 - 🔑 **express-session** — Manages user sessions and authentication state using session cookies.
     - 🔗 Reference: [[express-session node.js]]
 - 🔐 **bcrypt** — Securely hashes passwords before storing them in the database and verifies passwords during login.
-    - 🔗 Reference: 
+    - 🔗 Reference: [[bcrypt node.js]]
 - ✅ **zod** — Validates and checks incoming data, such as request bodies, parameters, and query strings.
     - 🔗 Reference:
 - 🏁 **Mutex** — Prevents **race conditions** by acting as a **synchronization mechanism.**
