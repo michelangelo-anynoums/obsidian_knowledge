@@ -5,6 +5,9 @@
 
 > [!important] **Reference: **[[Wave Basics]]
 
+> [!important] **Reference: ** [[Modulation]]
+
+
 ## Radio Waves
 
 **Radio waves** are a type of **electromagnetic wave** used to send information wirelessly.

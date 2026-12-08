@@ -174,3 +174,73 @@ Compatibility layers can help:
 **Remember:** Compile for your target OS, or use a compatibility layer when necessary.
 
 ---
+
+
+## 🛠️ Compiler & CPU Instruction Execution
+
+> [!important] The **compiler** translates human-readable source code into machine code that the target CPU can execute.
+
+```
+Source Code (C)
+      ↓
+Compiler (GCC)
+      ↓
+Assembly Code
+      ↓
+Assembler
+      ↓
+Machine Code (Binary)
+      ↓
+Executable (ELF / PE / Mach-O)
+      ↓
+OS Loader
+      ↓
+CPU
+      ↓
+Instruction Decoder
+      ↓
+CPU Execution Units
+      ↓
+🚀 Program Execution
+```
+
+### 🔧 Compiler
+
+- **Compiler:** Translates source code into assembly or directly into machine code.
+- **Assembler:** Converts assembly instructions into machine code.
+- **Linker:** Combines compiled code with required libraries and other object files.
+
+Example:
+
+```bash
+# Compile C source code
+gcc -S hello.c -o hello.s
+
+# Generate object code
+gcc -c hello.s -o hello.o
+
+# Link and generate executable
+gcc hello.o -o hello
+```
+
+### 🧠 CPU Instruction Decoder
+
+The CPU fetches machine instructions from memory.
+
+> [!abstract] The **instruction decoder** interprets their binary encoding and generates the internal control signals or micro-operations needed for execution.
+
+```
+Binary Instructions
+       ↓
+CPU Fetch
+       ↓
+Instruction Decoder
+       ↓
+Control Signals / Micro-operations
+       ↓
+CPU Execution Units
+       ↓
+Result
+```
+
+💡 **Key takeaway:** The compiler translates source code into machine instructions. The CPU decodes and executes those instructions using its internal hardware circuits.

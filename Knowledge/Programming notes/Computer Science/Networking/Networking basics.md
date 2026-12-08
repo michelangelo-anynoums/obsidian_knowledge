@@ -6,6 +6,8 @@
 
 > [!abstract] [Networking Ecosystem Explained!](https://www.youtube.com/watch?v=TR0RU2pmMeA) 
 
+> [!important] [Networking protocols](https://www.youtube.com/watch?v=p3vaaD9pn9I)
+
 > [!important] Networking basics reference: [Watch video](https://www.youtube.com/watch?v=255Pv3Z9gj4)
 
 > [!important] Networking basics 2 reference: [Watch video](https://www.youtube.com/watch?v=j7O6Uqy6ZJY)

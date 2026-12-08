@@ -1,7 +1,5 @@
 ## 🧠 CPU Naming & Generations (Intel vs AMD Ryzen)
 
----
-
 # 🔵 Intel CPUs
 
 ## 1. Naming Structure (Modern Intel)

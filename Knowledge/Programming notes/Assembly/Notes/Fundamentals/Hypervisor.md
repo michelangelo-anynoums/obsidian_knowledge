@@ -6,6 +6,8 @@ A **hypervisor (VMM — Virtual Machine Monitor)** is a software layer that allo
 
 It creates virtual hardware for each VM and manages access to the real hardware.
 
+![[Pasted image 20261208170643.png|451]]
+
 **Example:**
 
 One physical computer can run:

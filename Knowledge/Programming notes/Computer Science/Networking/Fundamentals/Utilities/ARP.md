@@ -78,7 +78,7 @@ arp.spoof on
 > [!note] ⚙️ Bettercap setup Interface selection, installation, and complete configuration:
 
 
-> 📎 **See:** [[Analyzing network]] 
+>  **See:** [[Analyzing network]] 
 
 ---
 

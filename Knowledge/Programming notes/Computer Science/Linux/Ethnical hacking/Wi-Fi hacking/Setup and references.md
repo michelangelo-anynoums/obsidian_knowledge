@@ -38,11 +38,13 @@ The **client** (laptop or phone) sends data wirelessly to the router or access p
 
 > 💡 **Key idea:** Wi-Fi provides the wireless connection, while security protocols protect the data transmitted across it.
 
-> [!question] *Wi-Fi security protocols*: [Explained!](https://www.youtube.com/watch?v=r_At4vSoVI4)
+> [!question] *Wi-Fi security protocols:* [Explained!](https://www.youtube.com/watch?v=r_At4vSoVI4)
 
-> [!warning] **Every router feature:** [Explained!](https://www.youtube.com/watch?v=rjcMe9GxMmM)
+> [!question] *Every router feature:* [Explained!](https://www.youtube.com/watch?v=rjcMe9GxMmM)
 
-> [!question] *Wi-Fi Generations*: [Explained!](https://www.youtube.com/watch?v=D_7OuxvKYLQ)
+> [!question] *Wi-Fi Generations:* [Explained!](https://www.youtube.com/watch?v=D_7OuxvKYLQ)
+
+> [!question] *Network devices:* [Explained!](https://www.youtube.com/watch?v=isqT9D2Q2Z0)
 
 ## 🛠️ Useful Tools
 
@@ -54,11 +56,11 @@ These tools are commonly used to observe Wi-Fi networks, capture wireless traffi
 
 > [!important] **Note reference:** [[Cybersecurity hands-on course]]
 
-> [!lesson] **Theory psychics:** [[Wireless Fundamentals]]
+> [!abstract] **Theory psychics:** [[Wireless Fundamentals]]
 
-> [!lesson] **Aicrack-ng Suite:** [[Aircrack-ng Suite]]
+> [!abstract] **Aicrack-ng Suite:** [[Aircrack-ng Suite]]
 
-> [!lesson] **mdk4 tool**: [[mdk4 tool]]
+> [!abstract] **mdk4 tool**: [[mdk4 tool]]
 
 > [!important] **Detecting deauthentication packets in Wireshark: ** [[Detect deauthentication attacks]]
 
@@ -90,6 +92,11 @@ These tools help discover nearby wireless networks and collect information such 
 
 > [!question] Reference for **arp-scan** tool: [[arp-scan]]
 
+> [!question] Reference for reconnaissance tools: [[Analyzing network]]
+
+> [!question] Reference for reconnaissance tools: [[ARP]]
+
+
 ---
 
 ### 📶 Popular Alfa Wi-Fi Adapters
@@ -105,6 +112,12 @@ These Alfa adapters are popular because they support monitor mode and packet cap
 |Alfa AWUS1900|Realtek RTL8814AU|
 |Alfa AWUS036AXML|MediaTek MT7921AU (Wi-Fi 6)|
 ![[Pasted image 20260720125925.png|383]]
+
+> [!important] **Communication flow: ** [[Network]]
+
+> [!abstract] **USB enumeration and Driver binding: ** [[USB enumeration]]
+
+> [!abstract] **Kernel in action:** [[Kernel]]
 
 ---
 
