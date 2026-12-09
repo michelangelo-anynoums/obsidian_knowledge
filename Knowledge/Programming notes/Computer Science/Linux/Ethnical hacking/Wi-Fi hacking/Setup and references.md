@@ -96,6 +96,7 @@ These tools help discover nearby wireless networks and collect information such 
 
 > [!question] Reference for reconnaissance tools: [[ARP]]
 
+> [!danger] **Wi-Fi hacking: ** [Explained!](https://www.youtube.com/watch?v=dZwbb42pdtg)
 
 ---
 

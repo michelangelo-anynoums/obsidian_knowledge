@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "6186d164d72fe652",
+        "id": "325128651adf5477",
         "type": "tabs",
         "children": [
           {
-            "id": "9fad8b6969e3deb2",
+            "id": "b9a9891b95efb6af",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Programming notes/Computer Science/Networking/Networking basics.md",
-                "mode": "preview",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Networking basics"
+              "title": "New tab"
             }
           }
         ]
@@ -101,7 +97,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 286.6453514099121
+    "width": 307.438533782959
   },
   "right": {
     "id": "d114518bb66c4b1d",
@@ -179,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Programming notes/Computer Science/Networking/Networking basics.md",
+                "file": "Programming notes/Wi-Fi mastery/Relevant/Wireless Fundamentals.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -210,7 +206,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 334.39263916015625
+    "width": 324.2496337890625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -223,53 +219,53 @@
       "graph:Open graph view": false
     }
   },
-  "active": "9fad8b6969e3deb2",
+  "active": "05c5467a3805d651",
   "lastOpenFiles": [
-    "Programming notes/Computer Science/Linux/Ethnical hacking/Wi-Fi hacking/Cybersecurity hands-on course.md",
-    "Programming notes/Computer Science/Linux/Ethnical hacking/Wireshark/Basics.md",
-    "Programming notes/Computer Science/Networking/Networking basics.md",
+    "Programming notes/Computer Science/Networking/Fundamentals/Search engine.md",
     "Programming notes/Computer Science/Networking/Fundamentals/OSI model.md",
-    "Programming notes/Assembly/Notes/Components/Network.md",
+    "Programming notes/Computer Science/Networking/Fundamentals/Mobile networks.md",
     "Programming notes/Computer Science/Networking/Fundamentals/Wireless technologies.md",
-    "Programming notes/Computer Science/Linux/Linux filesystem.md",
+    "Programming notes/Computer Science/Networking/Networking basics.md",
+    "Programming notes/Computer Science/Programming/Concepts/What is module.md",
+    "Programming notes/Computer Science/Programming/Concepts",
     "Prompt AI.md",
+    "Programming notes/Computer Science/Linux/Ethnical hacking/Wi-Fi hacking/Setup and references.md",
+    "Programming notes/Computer Science/Networking/Fundamentals/Utilities/ARP.md",
+    "Programming notes/Computer Science/Networking/Fundamentals/Utilities/Analyzing network.md",
+    "Programming notes/Computer Science/Linux/Ethnical hacking/Utilities/Proxy usage.md",
+    "Programming notes/Wi-Fi mastery/Relevant/Wireless Fundamentals.md",
+    "Programming notes/Physics/Electromagnetism/Atoms.md",
+    "Programming notes/Physics/Electromagnetism/Modulation.md",
+    "Programming notes/Physics/Electromagnetism/Wave Basics.md",
+    "Programming notes/Physics/Electromagnetism/How does radio work.md",
+    "Programming notes/Wi-Fi mastery/Images/Pasted image 20261209135426.png",
+    "Programming notes/Wi-Fi mastery/Images/cf44513a84e8701588025fa5e49e32c8.gif",
+    "Programming notes/Wi-Fi mastery/Notes/Wireless Monitoring.md",
+    "Programming notes/Wi-Fi mastery/Notes/Enterprise Wi-Fi.md",
+    "Programming notes/Wi-Fi mastery/Notes/Handshake Analysis.md",
+    "Programming notes/Wi-Fi mastery/Notes/Networking Basics.md",
+    "Programming notes/Wi-Fi mastery/Notes/OSI TCP IP Models.md",
+    "Programming notes/Wi-Fi mastery/Notes/Signal Strength Noise.md",
+    "Programming notes/Wi-Fi mastery/Notes/Wi-Fi Architecture.md",
+    "Programming notes/Wi-Fi mastery/Notes/Wi-Fi Standards.md",
+    "Programming notes/Wi-Fi mastery/Relevant",
+    "Programming notes/Physics/Electromagnetism",
+    "Programming notes/Physics/Notes/Untitled.md",
+    "Programming notes/Physics/Notes/Insulators.md",
     "Programming notes/Computer Science/Linux/Ethnical hacking/Wireshark",
     "Programming notes/Computer Science/Networking/Untitled",
-    "Programming notes/Computer Science/Linux/Ethnical hacking/Wi-Fi hacking/Detect deauthentication attacks.md",
-    "Programming notes/Computer Science/Linux/Ethnical hacking/Wi-Fi hacking/Setup and references.md",
-    "Programming notes/Computer Science/Linux/Terminal commands.md",
-    "Programming notes/Computer Science/Linux/Introduction.md",
     "Programming notes/Computer Science/Networking/Fundamentals/Utilities",
-    "Programming notes/Assembly/Notes/Fundamentals/Operating System/Kernel.md",
-    "Programming notes/Assembly/Notes/Fundamentals/Operating System/Operating system.md",
-    "Programming notes/Wi-Fi mastery/Notes/Wireless Security History.md",
-    "Programming notes/Computer Science/Networking/Fundamentals/Utilities/Analyzing network.md",
-    "Programming notes/Computer Science/Networking/Fundamentals/Utilities/ARP.md",
-    "Programming notes/Wi-Fi mastery/Notes/Wireless Fundamentals.md",
-    "Programming notes/Physics/Notes/Wave Basics.md",
-    "Programming notes/Computer Science/Linux/Ethnical hacking/Utilities/BIOS hack.md",
-    "Programming notes/Computer Science/Linux/Ethnical hacking/Windows hacking/Windows hash cracking.md",
-    "Programming notes/Computer Science/Linux/Ethnical hacking/Windows hacking/net command.md",
-    "Programming notes/Computer Science/Linux/Ethnical hacking/Windows hacking/arp util.md",
-    "Programming notes/Computer Science/Linux/Ethnical hacking/Utilities/Rolling codes.md",
-    "Programming notes/Computer Science/Linux/Ethnical hacking/Utilities/Tor service setup.md",
-    "Programming notes/Computer Science/Linux/Ethnical hacking/Utilities/Cracking .p12 certs.md",
     "Programming notes/Assembly/Presentations/Practice/UT2 - Práctica 1.pdf",
     "Programming notes/Assembly/Presentations/Practice/Memoria_conceptos.pdf",
     "Programming notes/Assembly/Presentations/Practice/Conversiones_binarios.pdf",
     "Programming notes/Assembly/Presentations/Practice/B1T2_Actividades_Microprocesador.pdf",
     "Programming notes/Assembly/Images/Pasted image 20261208170643.png",
     "Programming notes/Assembly/Images/Pasted image 20261208163247.png",
-    "Programming notes/Assembly/Utilities/Data recovery/Linux HDD recovery.pdf",
-    "Programming notes/Assembly/Utilities/Data recovery",
     "Programming notes/Assembly/Images/Pasted image 20261208163902.png",
     "Programming notes/Assembly/Images/Pasted image 20261208163401.png",
     "Programming notes/Computer Science/Other/Images/Images_1/Pasted image 20261207194457.png",
     "Programming notes/Assembly/Images/Pasted image 20261207192555.png",
     "Programming notes/Assembly/Images/Pasted image 20261207170622.png",
-    "Programming notes/Assembly/Images/Pasted image 20261207171603.png",
-    "Programming notes/Assembly/Images/Pasted image 20261207170716.png",
-    "Programming notes/Computer Science/Programming/Python/pygame",
-    "Programming notes/Assembly/Images/Pasted image 20261206123857.png"
+    "Programming notes/Assembly/Images/Pasted image 20261207171603.png"
   ]
 }

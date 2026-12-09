@@ -47,6 +47,10 @@ ip neigh show
 ![[Pasted image 20261128102150.png|352]]
 ### 🔁 `arp.spoof.fullduplex true`
 
+> [!important] **Sniffing attack: ** [Explained!](https://www.youtube.com/watch?v=-rSqbgI7oZM)
+
+> [!abstract] **Sniffing attack 2:** [Explained!](https://www.youtube.com/watch?v=dZwbb42pdtg)
+
 Enables spoofing in both directions.
 
 ```bash
