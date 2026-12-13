@@ -16,9 +16,12 @@
 
 `Client → Router / Access Point → Internet Provider (ISP) → Server`
 
-The **client** (laptop or phone) sends data wirelessly to the router or access point, which forwards it through the **ISP** to the destination server. The response travels back along the same path.
+> [!important] The **client** (laptop or phone) sends data wirelessly to the router or access point, which forwards it through the **ISP** to the destination server. 
+> The response travels back along the same path.
 
 ![[Pasted image 20261023064813.png|604]]
+
+> [!important] **Entire path workflow explained!** [[Workflow]]
 
 > [!abstract] **3D animation:** [Watch video](https://www.youtube.com/watch?v=Lv8aTcYV_MI)
 #### 💻 Cybersecurity tools worth knowing
@@ -46,6 +49,9 @@ The **client** (laptop or phone) sends data wirelessly to the router or access p
 
 > [!question] *Network devices:* [Explained!](https://www.youtube.com/watch?v=isqT9D2Q2Z0)
 
+> [!question] *Network devices 2:* [Explained!](https://www.youtube.com/watch?v=PY0wzgstIZ4)
+
+> [!question] *Types of routers:* [Explained!](https://www.youtube.com/watch?v=hoc8iRmKnho)
 ## 🛠️ Useful Tools
 
 ### 📡 Monitoring & Packet Capture
@@ -58,7 +64,7 @@ These tools are commonly used to observe Wi-Fi networks, capture wireless traffi
 
 > [!abstract] **Theory psychics:** [[Wireless Fundamentals]]
 
-> [!abstract] **Aicrack-ng Suite:** [[Aircrack-ng Suite]]
+> [!abstract] **Aicrack-ng Suite:** [[Aircrack-ng]]
 
 > [!abstract] **mdk4 tool**: [[mdk4 tool]]
 
@@ -97,6 +103,11 @@ These tools help discover nearby wireless networks and collect information such 
 > [!question] Reference for reconnaissance tools: [[ARP]]
 
 > [!danger] **Wi-Fi hacking: ** [Explained!](https://www.youtube.com/watch?v=dZwbb42pdtg)
+
+> [!warning] [Wi-Fi basics](https://youtu.be/vxvAp9drxNg) course explained!
+
+> [!warning] [Wi-Fi basics 2](https://www.youtube.com/watch?v=2Swg_oPNXq8) course explained!
+
 
 ---
 
@@ -140,7 +151,7 @@ These Alfa adapters are popular because they support monitor mode and packet cap
 
 ---
 
-## 🔑 The Master Key (PMK)
+### 🔑 The Master Key (PMK)
 
 > [!important] The **Pairwise Master Key (PMK)** is the main secret key.
 
@@ -164,7 +175,7 @@ These Alfa adapters are popular because they support monitor mode and packet cap
 
 ---
 
-## 🔒 The Temporal Key (PTK)
+### 🔒 The Temporal Key (PTK)
 
 > [!important] The **Pairwise Temporal Key (PTK)** is the working key.
 
@@ -187,7 +198,7 @@ These Alfa adapters are popular because they support monitor mode and packet cap
 
 ---
 
-## ⚙️ What Happens During the 4-Way Handshake?
+### ⚙️ What Happens During the 4-Way Handshake?
 
 Imagine your laptop wants to join the Wi-Fi.
 
@@ -260,7 +271,7 @@ From this point on, Wi-Fi data is encrypted before it is transmitted.
 
 ---
 
-## 🧠 Why Use Random Numbers?
+### 🧠 Why Use Random Numbers?
 
 The random numbers (ANonce and SNonce) make every connection unique.
 
@@ -277,7 +288,7 @@ This helps protect against replay attacks and ensures that each session has its 
 
 ---
 
-## 📦 Simple Flow
+### 📦 Simple Flow
 
 ```bash
 Password

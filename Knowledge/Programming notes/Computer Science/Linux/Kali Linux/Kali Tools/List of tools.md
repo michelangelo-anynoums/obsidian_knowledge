@@ -157,9 +157,19 @@
 
 ---
 
+### Cupp [[Cupp]]
+
+**Purpose:**  CUPP is a **custom wordlist generator** built around personal information profiling. ⁠⁠
+
+- **Profile-based generation:** Asks for structured facts (name, birthdate, interests) and produces many mutations of those seeds. ⁠
+
+Unlike Crunch's brute-force pattern approach, CUPP excels when you know personal details but not the password's structure.
+
+---
+
 ## 5. 📡 Wireless Security
 
-### Aircrack-ng Suite [[Aircrack-ng Suite]]
+### Aircrack-ng Suite [[Aircrack-ng]]
 
 **Purpose:** Wi-Fi security auditing.
 
@@ -228,7 +238,7 @@
 
 ## 8. 🔐 Remote Access & Authentication
 
-### SSH — Secure Shell [[SSH (Secure Shell)]]
+### SSH — Secure Shell [[SSH]]
 
 **Purpose:** Secure remote system administration.
 

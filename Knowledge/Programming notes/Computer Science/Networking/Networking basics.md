@@ -4,19 +4,47 @@
 
 > [!abstract] 🎯 Goal Understand IP addresses, binary, subnet masks, NAT, and subnetting.
 
-> [!abstract] [Networking Ecosystem Explained!](https://www.youtube.com/watch?v=TR0RU2pmMeA) 
+> [!abstract] **Building virtual CISCO network:** [Tutorial!](https://youtu.be/sFck88rcl4s)
+### 📚 Networking — References & Learning Resources
 
-> [!important] [Networking protocols](https://www.youtube.com/watch?v=p3vaaD9pn9I)
+> [!abstract] 🎯 Purpose Video references and learning resources covering networking fundamentals, internet architecture, protocols, APIs and communication technologies.
 
-> [!important] Networking basics reference: [Watch video](https://www.youtube.com/watch?v=255Pv3Z9gj4)
+#### 🌐 01. Internet & Networking Fundamentals
 
-> [!important] Networking basics 2 reference: [Watch video](https://www.youtube.com/watch?v=j7O6Uqy6ZJY)
+- [Networking Ecosystem Explained](https://www.youtube.com/watch?v=TR0RU2pmMeA) — Overview of the networking ecosystem.
+- [Networking Basics](https://www.youtube.com/watch?v=255Pv3Z9gj4) — Introduction to networking fundamentals.
+- [Networking Basics 2](https://www.youtube.com/watch?v=j7O6Uqy6ZJY) — Additional networking concepts.
+- [History of the Internet & Full Explanation](https://www.youtube.com/watch?v=tRijLaXxSwU) — Internet history and architecture.
+- [Networking concepts](https://www.youtube.com/watch?v=bdeV_TjNfFA) — All essential networking concepts.
+- [How does Wi-Fi works?](https://youtu.be/Hjl3vVLrSFo) — Network architecture and wireless communication.
 
-> [!important] VoIP explanation: [Watch video](https://www.youtube.com/watch?v=Z4EuDqQ-8kU)
+#### 🔌 02. Network Protocols
 
-> [!warning] **Types of networks** [Explained!](https://www.youtube.com/watch?v=TKMXNLVZOPE)
+- [Networking Protocols](https://www.youtube.com/watch?v=p3vaaD9pn9I) — Introduction to network communication protocols.
+- [TCP/IP](https://youtu.be/EJzitviiv2c) — Understanding the TCP/IP networking model.
 
-> [!warning] **Types of APIs:** [Explained!](https://www.youtube.com/watch?v=IZmubbJxddQ)
+#### 🖧 03. Network Types & Architecture
+
+- [Types of Networks Explained](https://www.youtube.com/watch?v=TKMXNLVZOPE) — Different network categories and structures.
+- [How does Ethernet works?](https://www.youtube.com/watch?v=x3c1ih2NJEg) — Explanation about routing and communication.
+
+#### 🔗 04. APIs & Communication
+
+- [Types of APIs Explained](https://www.youtube.com/watch?v=IZmubbJxddQ) — Introduction to API types and communication.
+- [VoIP Explained](https://www.youtube.com/watch?v=Z4EuDqQ-8kU) — Voice over Internet Protocol and internet-based communication.
+
+---
+
+> [!tip] 💡 Suggested Learning Order
+> 
+> 1. Internet history and networking ecosystem.
+> 2. Networking fundamentals.
+> 3. Network types and architecture.
+> 4. TCP/IP and networking protocols.
+> 5. APIs and VoIP.
+
+> [!note] 📌 Reference Note These are supplementary learning materials. Use them alongside the main teaching note: [[From Client to Server — How the Internet Really Works]].
+
 ## 1. 📍 IP Addresses
 
 An **IP address** identifies a network interface so data can reach the correct device.
@@ -118,6 +146,8 @@ RFC 1918 defines three private IPv4 ranges.
 ### 🌍 How NAT works
 
 **NAT = Network Address Translation**
+
+> [!important] **NAT:** [Explained!](https://www.youtube.com/watch?v=LqkIJc0rEfs)
 
 Multiple private devices can share one public IPv4 address through NAT/PAT.
 

@@ -2,10 +2,7 @@
 
 ## 1. What is Crunch?
 
-**Crunch** is a wordlist generator available in Kali Linux. It creates lists of possible words, numbers, or character combinations based on rules you give it.
-
-These wordlists can be useful in **authorized security testing**, for example when testing the strength of your own passwords.
-
+> [!important] **Crunch** is a wordlist generator available in Kali Linux. It creates lists of possible words, numbers, or character combinations based on rules you give it.
 ## 2. Basic Syntax
 
 The basic command is:

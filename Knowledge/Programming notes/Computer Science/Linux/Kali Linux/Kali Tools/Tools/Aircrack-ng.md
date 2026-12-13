@@ -2,7 +2,7 @@
 
 ## 📌 What is Aircrack-ng?
 
-**Aircrack-ng** is a free tool used to **test Wi-Fi security**. It helps security professionals check whether a wireless network is secure.
+> [!important] **Aircrack-ng** is a free tool used to **test Wi-Fi security**. It helps security professionals check whether a wireless network is secure.
 
 ---
 
@@ -108,8 +108,9 @@ sudo aircrack-ng handshake.cap -w /usr/share/wordlists/rockyou.txt
 
 ➡️ Test passwords from the **rockyou.txt** wordlist against the captured WPA/WPA2 handshake.
 
-**Better with hashcat tool: ** [[Hashcat]]
-> **hashcat** can crack a password much faster than **aircrack-ng** but it requires powerful hardware setup.
+> [!abstract] **Better with hashcat tool: ** [[Hashcat]]
+
+> [!warning] **hashcat** can crack a password much faster than **aircrack-ng** but it requires powerful hardware setup.
 
 ---
 
@@ -152,17 +153,5 @@ sudo aircrack-ng handshake.cap -w /usr/share/wordlists/rockyou.txt
 📖 **Wordlist** — A file that contains many possible passwords (for example, `rockyou.txt`).
 
 📁 **.cap file** — A file that stores captured network packets.
-
----
-
-## ✅ Remember
-
-- 🆓 Aircrack-ng is **free and open-source**.
-    
-- 🐧 It is commonly used on **Linux**.
-    
-- 🛡️ Use it **only on networks you own or have permission to test**.
-    
-- 🎓 It is a popular tool for learning **wireless cybersecurity** and **ethical hacking**.
 
 ---

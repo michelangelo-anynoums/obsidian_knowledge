@@ -4,6 +4,8 @@
 
 > [!abstract] 💡 Overview Java uses a combination of compilation and interpretation to execute programs. Source code is compiled into **bytecode**, which runs on the Java Virtual Machine (JVM).
 
+> [!important] **Java ecosystem app**
+[Ecosystem explained!](https://www.youtube.com/watch?v=KBkHNI_nRLY)
 ## ⚙️ Execution Flow
 
 ```

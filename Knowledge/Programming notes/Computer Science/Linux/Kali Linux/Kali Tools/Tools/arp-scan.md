@@ -2,8 +2,7 @@
 
 ## 📌 What is arp-scan?
 
-**arp-scan** is a network discovery tool used to find devices connected to a local network (LAN). 🌐
-
+> [!important] **arp-scan** is a network discovery tool used to find devices connected to a local network (LAN). 🌐
 It works by sending **ARP requests** and checking which devices reply.
 
 You can use it to discover:
@@ -13,7 +12,6 @@ You can use it to discover:
 ✅ Device manufacturers (vendor names)  
 ✅ Number of devices connected to the network
 
-⚠️ Use arp-scan only on networks you own or have permission to test.
 
 ---
 

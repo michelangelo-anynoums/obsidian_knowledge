@@ -38,8 +38,17 @@ Statistics -> Capture File properties
 Statistcs -> Resolved adresses
 Statistics -> Protocol hierarchy
 Statistcs -> Conversations
+Statistcs -> Endpoints
+Statistcs -> Packet length
+Statistcs -> I/O Graphs
+Statistcs -> Service Response Time
+Statistcs -> DHCP
 
-25 minutes stop
+
+---
+
+
+
 
 
 

@@ -4,17 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "325128651adf5477",
+        "id": "f47194a4480a5281",
         "type": "tabs",
         "children": [
           {
-            "id": "b9a9891b95efb6af",
+            "id": "e1818ecb0a44eee0",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "pdf",
+              "state": {
+                "file": "Programming notes/Computer Science/Digitalizacion/Libro digitalización.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Libro digitalización"
             }
           }
         ]
@@ -175,7 +177,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Programming notes/Wi-Fi mastery/Relevant/Wireless Fundamentals.md",
+                "file": "Programming notes/Computer Science/Digitalizacion/Libro digitalización.pdf",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -219,39 +221,41 @@
       "graph:Open graph view": false
     }
   },
-  "active": "05c5467a3805d651",
+  "active": "e1818ecb0a44eee0",
   "lastOpenFiles": [
-    "Programming notes/Computer Science/Networking/Fundamentals/Search engine.md",
-    "Programming notes/Computer Science/Networking/Fundamentals/OSI model.md",
-    "Programming notes/Computer Science/Networking/Fundamentals/Mobile networks.md",
-    "Programming notes/Computer Science/Networking/Fundamentals/Wireless technologies.md",
+    "Programming notes/Computer Science/Digitalizacion/Básicos.md",
+    "Programming notes/Computer Science/Linux/Ethnical hacking/Wireshark/Basics.md",
+    "Programming notes/Computer Science/Linux/Terminal commands.md",
     "Programming notes/Computer Science/Networking/Networking basics.md",
-    "Programming notes/Computer Science/Programming/Concepts/What is module.md",
-    "Programming notes/Computer Science/Programming/Concepts",
+    "Programming notes/Assembly/Utilities/Data recovery/Communication flow.md",
+    "Programming notes/Computer Science/Programming/Concepts/App security.md",
     "Prompt AI.md",
     "Programming notes/Computer Science/Linux/Ethnical hacking/Wi-Fi hacking/Setup and references.md",
-    "Programming notes/Computer Science/Networking/Fundamentals/Utilities/ARP.md",
-    "Programming notes/Computer Science/Networking/Fundamentals/Utilities/Analyzing network.md",
-    "Programming notes/Computer Science/Linux/Ethnical hacking/Utilities/Proxy usage.md",
-    "Programming notes/Wi-Fi mastery/Relevant/Wireless Fundamentals.md",
-    "Programming notes/Physics/Electromagnetism/Atoms.md",
-    "Programming notes/Physics/Electromagnetism/Modulation.md",
-    "Programming notes/Physics/Electromagnetism/Wave Basics.md",
-    "Programming notes/Physics/Electromagnetism/How does radio work.md",
+    "Programming notes/Computer Science/Programming/JavaScript/Execution JavaScript.md",
+    "Programming notes/Computer Science/Programming/Java/Fundamentals/For loops.md",
+    "Programming notes/Computer Science/Programming/Java/Java Execution.md",
+    "Programming notes/Computer Science/Programming/Java/Fundamentals/Java ecosystem.md",
+    "Programming notes/Computer Science/Programming/Concepts/What is module.md",
+    "Programming notes/Computer Science/Utilities/Utilities/VeraCrypt.md",
+    "Programming notes/Computer Science/Utilities/Utilities/Schtasks.md",
+    "Programming notes/Computer Science/Utilities/Utilities/diskpart.md",
+    "Programming notes/Computer Science/Other/Utilities/Burn_disk.md",
+    "Programming notes/Computer Science/Linux/Linux filesystem.md",
+    "Programming notes/Computer Science/Linux/Terminal prompt.md",
+    "Programming notes/Computer Science/Linux/Introduction.md",
+    "Programming notes/Computer Science/Networking/Fundamentals/Network Technologies.md",
+    "Programming notes/Computer Science/Networking/Fundamentals/URL structure.md",
+    "Programming notes/Computer Science/Networking/Fundamentals/Mobile networks.md",
+    "Programming notes/Computer Science/Networking/Fundamentals/Search engine.md",
+    "Programming notes/Computer Science/Linux/Ethnical hacking/Wi-Fi hacking/Cybersecurity hands-on course.md",
+    "Programming notes/Computer Science/Linux/Ethnical hacking/Wi-Fi hacking/Detect deauthentication attacks.md",
+    "Programming notes/Computer Science/Utilities/Images/Images_2/Pasted image 20261213124234.png",
+    "Programming notes/Computer Science/Linux/Kali Linux/Kali Tools/Images/Pasted image 20260829125459.png",
+    "Programming notes/Computer Science/Programming/Concepts",
     "Programming notes/Wi-Fi mastery/Images/Pasted image 20261209135426.png",
     "Programming notes/Wi-Fi mastery/Images/cf44513a84e8701588025fa5e49e32c8.gif",
-    "Programming notes/Wi-Fi mastery/Notes/Wireless Monitoring.md",
-    "Programming notes/Wi-Fi mastery/Notes/Enterprise Wi-Fi.md",
-    "Programming notes/Wi-Fi mastery/Notes/Handshake Analysis.md",
-    "Programming notes/Wi-Fi mastery/Notes/Networking Basics.md",
-    "Programming notes/Wi-Fi mastery/Notes/OSI TCP IP Models.md",
-    "Programming notes/Wi-Fi mastery/Notes/Signal Strength Noise.md",
-    "Programming notes/Wi-Fi mastery/Notes/Wi-Fi Architecture.md",
-    "Programming notes/Wi-Fi mastery/Notes/Wi-Fi Standards.md",
     "Programming notes/Wi-Fi mastery/Relevant",
     "Programming notes/Physics/Electromagnetism",
-    "Programming notes/Physics/Notes/Untitled.md",
-    "Programming notes/Physics/Notes/Insulators.md",
     "Programming notes/Computer Science/Linux/Ethnical hacking/Wireshark",
     "Programming notes/Computer Science/Networking/Untitled",
     "Programming notes/Computer Science/Networking/Fundamentals/Utilities",
@@ -263,9 +267,7 @@
     "Programming notes/Assembly/Images/Pasted image 20261208163247.png",
     "Programming notes/Assembly/Images/Pasted image 20261208163902.png",
     "Programming notes/Assembly/Images/Pasted image 20261208163401.png",
-    "Programming notes/Computer Science/Other/Images/Images_1/Pasted image 20261207194457.png",
-    "Programming notes/Assembly/Images/Pasted image 20261207192555.png",
-    "Programming notes/Assembly/Images/Pasted image 20261207170622.png",
-    "Programming notes/Assembly/Images/Pasted image 20261207171603.png"
+    "Programming notes/Computer Science/Utilities/Images/Images_1/Pasted image 20261207194457.png",
+    "Programming notes/Assembly/Images/Pasted image 20261207192555.png"
   ]
 }

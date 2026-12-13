@@ -1,6 +1,9 @@
 ## 🔐 SSH (Secure Shell) – Short Introduction
 
-**SSH (Secure Shell)** is a secure network protocol used to **remotely access and control another computer over a network**. It encrypts all communication, making it safe from eavesdropping and tampering. SSH is widely used by system administrators, developers, and cybersecurity professionals to manage servers, transfer files, and automate tasks.
+> [!important] **SSH (Secure Shell)** is a secure network protocol used to **remotely access and control another computer over a network**. 
+It encrypts all communication, making it safe from eavesdropping and tampering. 
+
+SSH is widely used by system administrators, developers, and cybersecurity professionals to manage servers, transfer files, and automate tasks.
 
 SSH works on a **client–server model**:
 
@@ -79,7 +82,7 @@ Example:
 
 ## Using SSH on **Windows 11**
 
-❗ SSH is **NOT Linux-only** — Windows 11 supports SSH natively.
+> [!warning]  SSH is **NOT Linux-only** — Windows 11 supports SSH natively.
 
 ### Option 1: Built-in SSH in Windows 11 (Recommended)
 
