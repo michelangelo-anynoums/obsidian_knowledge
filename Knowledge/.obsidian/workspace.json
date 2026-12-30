@@ -11,12 +11,17 @@
             "id": "467a183476e40f8e",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "Programming notes/Computer Science/Digitalizacion/Libro digitalización.pdf"
+                "file": "Programming notes/Computer Science/Networking/Networking roadmap.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-file-text",
-              "title": "Libro digitalización"
+              "icon": "lucide-file",
+              "title": "Networking roadmap"
             }
           }
         ]
@@ -116,7 +121,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Programming notes/Computer Science/Digitalizacion/Libro digitalización.pdf",
+                "file": "Programming notes/Computer Science/Networking/Networking roadmap.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -222,6 +227,8 @@
   },
   "active": "467a183476e40f8e",
   "lastOpenFiles": [
+    "Programming notes/Computer Science/Networking/Fundamentals/Fundamentals.md",
+    "Programming notes/Computer Science/Digitalizacion/Libro digitalización.pdf",
     "Programming notes/Computer Science/Database/Creación/SQL learning/4. Joins, Order by, Group by.md",
     "Prompt AI.md",
     "Programming notes/Computer Science/Database/Creación/SQL learning/3. Select, Insert, Check.md",
@@ -246,7 +253,6 @@
     "Programming notes/Assembly/Notes/Components/Network/Specifications.md",
     "Programming notes/Computer Science/Networking/Networking roadmap.md",
     "Programming notes/Computer Science/Networking/Fundamentals/01. Networking Fundamentals/Network types.md",
-    "Programming notes/Computer Science/Networking/Fundamentals/Fundamentals.md",
     "Programming notes/Computer Science/Networking/Fundamentals/01. Networking Fundamentals",
     "Programming notes/Computer Science/Networking/CCNA.md",
     "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/Wi-Fi hacking/Detect deauthentication attacks.md",
@@ -254,7 +260,6 @@
     "Programming notes/Computer Science/Linux/Cybersecurity/Kali Linux/Kali Tools/Tools/Aircrack-ng.md",
     "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/Wi-Fi hacking/Cybersecurity hands-on course.md",
     "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/Internet interfaces.md",
-    "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/ARP Spoofing.md",
     "Programming notes/Images/hashcat-logo-image.png",
     "Programming notes/Computer Science/Linux/Cybersecurity/Other techniques",
     "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis",
@@ -264,7 +269,6 @@
     "Programming notes/Images/gpu-m5-apple-example.png",
     "Programming notes/Images/intel-arc-b580-gpu-example.png",
     "Programming notes/Images/gpu-nvidia-geforce-rtx-4060-example.png",
-    "Programming notes/Computer Science/Programming/Assembly",
     "Programming notes/Images/efi-system-partition-image.png",
     "Programming notes/Images/low-high-frequency-formula-period.png",
     "Programming notes/Images/period-frequency-formula.png",

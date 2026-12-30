@@ -55,6 +55,7 @@ Data → Packets → Destination
 **Understand how devices are identified.**
 
 - IPv4 / IPv6
+- MAC address
 - Public / Private IP
 - Static / Dynamic IP
 - Loopback
