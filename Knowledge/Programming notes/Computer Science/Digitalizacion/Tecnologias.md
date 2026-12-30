@@ -367,21 +367,35 @@ Las 5 V del Big Data:
 
 ---
 
-# ⭐ LO MÁS IMPORTANTE
 
-|Concepto|Definición corta|
-|---|---|
-|Digitalización|Transformar información analógica en digital.|
-|IT|Tecnologías que gestionan información y datos.|
-|OT|Tecnologías que controlan procesos físicos.|
-|THD|Tecnologías que impulsan la innovación digital.|
-|Industria 4.0|Aplicación de tecnologías inteligentes en la industria.|
-|IoT|Conexión de objetos físicos a Internet.|
-|Cloud Computing|Recursos informáticos a través de Internet.|
-|Big Data|Análisis de grandes cantidades de datos.|
-|IA|Simulación de la inteligencia humana en máquinas.|
-|Blockchain|Registro descentralizado y seguro de transacciones.|
-|Ciberseguridad|Protección de sistemas y datos.|
-|IaaS|Infraestructura como servicio.|
-|PaaS|Plataforma como servicio.|
-|SaaS|Software como servicio.|
+# 8. Aplicaciones de la inteligencia Artificial (IA)
+
+Es la simulación de la inteligencia humana mediante máquinas, capaces de aprender, analizar información y tomar decisiones.
+
+## Aplicaciones de la IA
+
+- Fotografía y reconocimiento facial.
+- Redes sociales y asistentes digitales.
+- Escritura y creación de contenido.
+- Videojuegos y mapas.
+- Contenido audiovisual.
+
+## Tipos de IA
+
+- **IA empática y emocional:** comprende y responde a las emociones humanas.
+- **IA creativa y artística:** genera imágenes, textos y música.
+
+## Aplicaciones y tecnologías relacionadas
+
+- **IA y robótica:** permite crear robots autónomos para cuidar personas, explorar y trabajar en agricultura.
+- **IA e impresión 3D:** mejora la fabricación y el rendimiento de las impresoras 3D.
+- **IA y biometría:** mejora la seguridad y la identificación de personas.
+- **IA y realidad virtual/aumentada:** crea experiencias interactivas en educación, salud y trabajo.
+- **IA e Internet de las cosas:** conecta dispositivos inteligentes y permite controlar hogares y fábricas.
+- **IA y blockchain:** ayuda a detectar fraudes y mejorar la seguridad de los datos.
+- **IA y la nube:** facilita almacenar, procesar y organizar información.
+
+### Idea principal
+
+La inteligencia artificial se utiliza en muchos ámbitos y ayuda a automatizar tareas, mejorar la seguridad y facilitar la vida cotidiana.
+

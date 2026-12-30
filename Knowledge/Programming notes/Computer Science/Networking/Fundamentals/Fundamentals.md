@@ -3,11 +3,7 @@
 ![[social-network-image.png|540]]
 
 > [!abstract] 🎯 Goal Understand IP addresses, binary, subnet masks, NAT, and subnetting.
-
-> [!abstract] **Building virtual CISCO network:** ![Tutorial!](https://youtu.be/sFck88rcl4s)
 ### 📚 Networking — References & Learning Resources
-
-> [!abstract] 🎯 Purpose Video references and learning resources covering networking fundamentals, internet architecture, protocols, APIs and communication technologies.
 
 #### 🌐 01. Internet & Networking Fundamentals
 

@@ -8,12 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "467a183476e40f8e",
+            "id": "8cbc72771f4708d2",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Programming notes/Computer Science/Networking/Networking roadmap.md",
+                "file": "Prompt AI.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Networking roadmap"
+              "title": "Prompt AI"
             }
           }
         ]
@@ -105,7 +105,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 291.24934005737305
+    "width": 253.8420524597168
   },
   "right": {
     "id": "d114518bb66c4b1d",
@@ -121,7 +121,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Programming notes/Computer Science/Networking/Networking roadmap.md",
+                "file": "Prompt AI.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -225,12 +225,15 @@
       "graph:Open graph view": false
     }
   },
-  "active": "467a183476e40f8e",
+  "active": "8cbc72771f4708d2",
   "lastOpenFiles": [
     "Programming notes/Computer Science/Networking/Fundamentals/Fundamentals.md",
-    "Programming notes/Computer Science/Digitalizacion/Libro digitalización.pdf",
-    "Programming notes/Computer Science/Database/Creación/SQL learning/4. Joins, Order by, Group by.md",
+    "Programming notes/Computer Science/Networking/Web technologies/CISCO Network building.md",
     "Prompt AI.md",
+    "Programming notes/Computer Science/Digitalizacion/Libro digitalización.pdf",
+    "Programming notes/Computer Science/Digitalizacion/Tecnologias.md",
+    "Programming notes/Computer Science/Networking/Networking roadmap.md",
+    "Programming notes/Computer Science/Database/Creación/SQL learning/4. Joins, Order by, Group by.md",
     "Programming notes/Computer Science/Database/Creación/SQL learning/3. Select, Insert, Check.md",
     "Programming notes/Computer Science/Database/Creación/SQL learning/2. Alter, Constraints, Modify.md",
     "Programming notes/Computer Science/Database/Creación/SQL learning/1. Users, Tables, Types.md",
@@ -246,12 +249,10 @@
     "Programming notes/Computer Science/Programming/JavaScript/Frontend/TypeScript",
     "Programming notes/Computer Science/Programming/JavaScript/Backend/Untitled",
     "Programming notes/Computer Science/Programming/Concepts/XSS Types.md",
-    "Programming notes/Computer Science/Networking/Web technologies/CISCO Network building.md",
     "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/Wi-Fi hacking/Workflow.md",
     "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/Wi-Fi hacking/Setup and references.md",
     "Programming notes/Computer Science/Networking/Web technologies/Network devices.md",
     "Programming notes/Assembly/Notes/Components/Network/Specifications.md",
-    "Programming notes/Computer Science/Networking/Networking roadmap.md",
     "Programming notes/Computer Science/Networking/Fundamentals/01. Networking Fundamentals/Network types.md",
     "Programming notes/Computer Science/Networking/Fundamentals/01. Networking Fundamentals",
     "Programming notes/Computer Science/Networking/CCNA.md",
@@ -259,7 +260,6 @@
     "Programming notes/Computer Science/Networking/Web technologies",
     "Programming notes/Computer Science/Linux/Cybersecurity/Kali Linux/Kali Tools/Tools/Aircrack-ng.md",
     "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/Wi-Fi hacking/Cybersecurity hands-on course.md",
-    "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/Internet interfaces.md",
     "Programming notes/Images/hashcat-logo-image.png",
     "Programming notes/Computer Science/Linux/Cybersecurity/Other techniques",
     "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis",
