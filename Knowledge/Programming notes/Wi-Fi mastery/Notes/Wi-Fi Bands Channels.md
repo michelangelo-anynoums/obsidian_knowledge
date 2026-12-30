@@ -1,6 +1,6 @@
 # Wi-Fi Bands + Channels
 
-![[Pasted image 20260722082132.png|527]]
+![[router-phone-image.png|527]]
 ## **2.4 GHz**
 
 - **2.4 GHz** is the oldest and most common Wi-Fi band.
@@ -56,7 +56,7 @@
 
 ## **What is a Channel?**
 
-![[Pasted image 20260722082150.png|520]]
+![[channel-wifi-2.4ghz-bandwidth-diagram.png|520]]
 
 A **channel** is a **small range of radio frequencies** used to carry Wi-Fi signals.
 

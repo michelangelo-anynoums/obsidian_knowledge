@@ -2,7 +2,7 @@
 
 > [!abstract] **The brain of the computer** The CPU executes instructions, performs calculations and coordinates the work of other computer components.
 
-![[Pasted image 20261205201257.png|698]]
+![[cpu-image-example-2.png|698]]
 
 ## 🎬 Learning Resources
 
@@ -18,7 +18,7 @@
 
 > [!important] A program travels through several layers before becoming physical electrical operations.
 
-![[Pasted image 20261205195211.png|599]]
+![[cpu-architecure-levels.png|599]]
 
 |Layer|What it does|
 |---|---|
@@ -60,7 +60,7 @@ Machine code → Binary instructions
 ## ⚙️ 2. CPU Architecture
 
 
-![[Pasted image 20261205195425.png|588]]
+![[cpu-architecture-each-block-explained.png|588]]
 
 > [!abstract] A modern CPU contains several specialized components working together.
 
@@ -202,7 +202,7 @@ A separate graphics processor with its own video memory (VRAM).
 
 A CPU is a silicon chip containing billions of microscopic transistors.
 
-![[Pasted image 20261205194828.png|550]]
+![[cpu-transistors-architecture-inside.png|550]]
 
 Its internal structure is divided into functional areas:
 

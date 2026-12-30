@@ -152,7 +152,7 @@ The motherboard connects the computer's components and allows them to communicat
 
 ---
 
-## 🧠 RAM — Random Access Memory [[Definition]]
+## 🧠 RAM — Random Access Memory [[RAM Functionality]]
 
 RAM temporarily stores data and instructions that the system is actively using.
 
@@ -211,7 +211,7 @@ Storage retains files, applications, and the operating system when the computer 
 
 ---
 
-## 🎮 GPU — Graphics Processing Unit [[GPU and MEMORY]]
+## 🎮 GPU — Graphics Processing Unit [[GPU Breakdown]]
 
 The GPU processes graphics and performs parallel computations.
 
@@ -272,14 +272,14 @@ Heat sinks transfer heat away from components and release it into the surroundin
 - Move air approximately parallel to the fan's rotational axis.
 - Common in desktop cases, CPU coolers, and radiators.
 
-![[Pasted image 20260724140653.png|339]]
+![[air-colling-ventilation-components.png|339]]
 
 ### Blower Fans
 
 - Draw air in and redirect it outward, typically at an angle to the intake.
 - Common in compact devices and some laptop cooling systems.
 
-![[Pasted image 20260724140619.png|427]]
+![[air-colling-ventilation-example-2.png|427]]
 
 ---
 
@@ -337,7 +337,7 @@ Dust restricts airflow and can reduce the effectiveness of cooling systems.
 - **Thunderbolt 3 / 4 / 5:** High-speed connectivity using USB-C connectors.
 - **USB Extension Cable:** Extends the reach of a USB connection.
 
-![[Pasted image 20261022062646.png|325]]
+![[inside-usb-c-cable.png|325]]
 
 ## 🖥️ Display & Video Cables
 
@@ -349,7 +349,7 @@ Dust restricts airflow and can reduce the effectiveness of cooling systems.
 - **USB-C Display Cable:** Transmits video using supported DisplayPort Alternate Mode or Thunderbolt functionality.
 - **SDI:** Professional digital video connection used in broadcast equipment.
 
-![[Pasted image 20261022062903.png|446]]
+![[monitor-cables-types.png|446]]
 ## 🌐 Network & Internet Cables
 
 - **Ethernet (RJ45):** Wired network connection for computers, routers, and switches.
@@ -360,7 +360,7 @@ Dust restricts airflow and can reduce the effectiveness of cooling systems.
 - **Fiber Optic:** Transmits data using light; common in high-speed networks and internet infrastructure.
 - **Coaxial:** Used for cable internet, antennas, and some networking equipment.
 
-![[Pasted image 20261022063226.png|350]]
+![[ethernet-cable-categories.png|350]]
 
 ## 🎧 Audio Cables
 
@@ -371,7 +371,7 @@ Dust restricts airflow and can reduce the effectiveness of cooling systems.
 - **USB Audio Cable:** Connects USB microphones, headsets, and audio interfaces.
 - **XLR:** Balanced audio connection for microphones and professional equipment.
 
-![[Pasted image 20261022063346.png|605]]
+![[audio-screen-cables.png|605]]
 ## 💾 Internal Storage & Drive Cables
 
 - **SATA Data Cable:** Connects SATA HDDs and SSDs to the motherboard.

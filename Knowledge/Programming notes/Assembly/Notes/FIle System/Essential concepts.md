@@ -1,5 +1,5 @@
 
-> [!important] **YouTube reference:** [file systems explained!](https://youtu.be/5AE7ARZGe2Y)
+> [!important] **YouTube reference:** ![file systems explained!](https://youtu.be/5AE7ARZGe2Y)
 
 
 # 💾 PC File Systems — A Simple Guide
@@ -8,13 +8,13 @@
 
 Think of a disk as a huge library 📚. The file system is the system that organizes the shelves, records where every book is stored, and helps you find it again.
 
-![[Pasted image 20261023073320.png|613]]
+![[hdd-ssd-comparation-diagram.png|613]]
 
 ---
 
 ## 🧱 1. What Is a File System?
 
-A file system manages how data is stored and retrieved on a storage device.
+> [!important] A file system manages how data is stored and retrieved on a storage device.
 
 It helps the computer:
 
@@ -49,7 +49,7 @@ These concepts explain how data is stored at different levels.
 - **Byte:** A group of 8 bits.
 - **Kilobyte (KB), megabyte (MB), gigabyte (GB):** Units used to measure data size.
 
-![[Pasted image 20261023073507.png|431]]
+![[bit-vs-byte.png|431]]
 
 ### 🔹 Sector
 
@@ -59,7 +59,7 @@ A **sector** is a small addressable unit of storage on a disk.
 - Modern disks often use 4,096-byte physical sectors.
 - The operating system and storage device work together to read and write data in addressable units.
 
-![[Pasted image 20261023073201.png|453]]
+![[memory-logical-sectors-diagram.png|453]]
 
 ### 🔹 Cluster
 
@@ -79,7 +79,7 @@ The unused space in the last cluster is called **slack space**.
 - Larger clusters can reduce allocation overhead for large files.
 - The best size depends on the file system and how the disk is used.
 
-![[Pasted image 20261023073230.png|388]]
+![[hdd-logical-sectors-diagram.png|388]]
 
 ---
 
@@ -101,7 +101,7 @@ A disk might contain:
 - A recovery partition.
 - A data partition.
 
-![[Pasted image 20261207192555.png|468]]
+![[hard-drive-partitions.png|468]]
 ### 📦 Volume
 
 A storage area that an operating system can use, usually with a file system.
@@ -120,11 +120,11 @@ Example:
 
 ---
 
-![[Pasted image 20261127115501.png|617]]
+![[mbr-vs-gpt-partition-schemes.png|617]]
 
 ## 🧭 4. MBR — Master Boot Record
 
-**MBR** is an older partitioning scheme used to describe disk partitions and support traditional PC booting.
+> [!important] **MBR** is an older partitioning scheme used to describe disk partitions and support traditional PC booting.
 
 It is located in the first sector of an MBR-partitioned disk.
 
@@ -145,7 +145,7 @@ MBR has limited partition-table space and uses 32-bit sector addressing, which r
 
 ## 🧭 5. GPT — GUID Partition Table
 
-**GPT** is the modern partitioning scheme commonly used on Windows PCs with UEFI firmware.
+> [!important] **GPT** is the modern partitioning scheme commonly used on Windows PCs with UEFI firmware.
 
 GPT stands for **GUID Partition Table**.
 
@@ -174,7 +174,7 @@ GPT stands for **GUID Partition Table**.
 
 ## ⚙️ 6. How a File System Organizes Data
 
-> A file system needs more than clusters to manage files. It also maintains information about files, folders, and available storage.
+> [!abstract] A file system needs more than clusters to manage files. It also maintains information about files, folders, and available storage.
 
 Important concepts include:
 
@@ -215,7 +215,7 @@ A file is fragmented when its data is stored in separate, non-contiguous locatio
 
 ## 🛡️ 7. Journaling and Data Integrity
 
-Some file systems use **journaling** to help recover from unexpected shutdowns or crashes.
+> [!important] Some file systems use **journaling** to help recover from unexpected shutdowns or crashes.
 
 ### How journaling works
 
@@ -246,7 +246,7 @@ For example, formatting a volume as NTFS creates the structures needed for NTFS 
 - **Quick format:** Creates new file-system structures without performing a full sector-by-sector scan of the volume.
 - **Full format:** In modern Windows versions, checks the volume for bad areas and writes zeros to its sectors.
 
-⚠️ Formatting can make existing files inaccessible. Always back up important data before formatting a drive.
+> [!warning] ⚠️ Formatting can make existing files inaccessible. Always back up important data before formatting a drive.
 
 ---
 

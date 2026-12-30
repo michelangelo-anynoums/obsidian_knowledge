@@ -173,6 +173,6 @@ It is widely used in:
 |Promises|Manage asynchronous operations|
 |async/await|Simplify asynchronous code|
 
-![[JavaScript_logo.png|309]]
+![[javascript-logo-image.png|309]]
 
 ---

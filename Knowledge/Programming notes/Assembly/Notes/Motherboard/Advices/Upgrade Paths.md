@@ -1,4 +1,4 @@
-![[Pasted image 20260828144255.png|379]]
+![[motherboard-ssd-change-example.png|379]]
 
 ### Upgrade Paths
 

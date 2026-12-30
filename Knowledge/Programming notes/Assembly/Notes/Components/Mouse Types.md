@@ -27,9 +27,9 @@ A **mechanical mouse** uses a physical ball on its underside to detect movement.
 
 **Buying Recommendation:** Mainly found as used or vintage models. Not recommended for most modern setups.
 
-![[Pasted image 20260710110952.png|351]]
+![[mechanical-mouse.png|351]]
 
-![[Pasted image 20260710111026.png|559]]
+![[mechanical-mouse-inside.png|559]]
 
 > [!tip] Remember **Mechanical = Uses a physical ball to track movement.**
 
@@ -37,7 +37,7 @@ A **mechanical mouse** uses a physical ball on its underside to detect movement.
 
 ## 🔴 Optical Mouse
 
-![[Pasted image 20260710111111.png|375]]
+![[optical-mouse-example.png|375]]
 
 An **optical mouse** uses a light source, usually an LED, and an image sensor to detect movement across a surface.
 
@@ -65,7 +65,7 @@ An **optical mouse** uses a light source, usually an LED, and an image sensor to
 
 ## 🔦 Laser Mouse
 
-![[Pasted image 20260710111337.png|272]]
+![[optical-mouse-example-2.png|272]]
 
 A **laser mouse** uses a laser-based optical sensor to track movement. It works similarly to a standard optical mouse but uses a different light source.
 
@@ -89,7 +89,7 @@ A **laser mouse** uses a laser-based optical sensor to track movement. It works 
 
 ## 🔌 Wired Mouse
 
-![[Pasted image 20260710111430.png|257]]
+![[laser-mouse-example.png|257]]
 
 A **wired mouse** connects directly to the computer using a cable, usually USB.
 
@@ -117,7 +117,7 @@ A **wired mouse** connects directly to the computer using a cable, usually USB.
 
 ## 📡 Wireless Mouse
 
-![[Pasted image 20260710111456.png|336]]
+![[wireless-mouse-example.png|336]]
 
 A **wireless mouse** connects to a computer without a physical data cable.
 
@@ -145,7 +145,7 @@ A **wireless mouse** connects to a computer without a physical data cable.
 
 ## 🎮 Gaming Mouse
 
-![[Pasted image 20260710111529.png|391]]
+![[wired-gaming-mouse-example.png|391]]
 
 A **gaming mouse** is designed for responsive control, precise tracking, and additional features useful in games.
 
@@ -171,7 +171,7 @@ A **gaming mouse** is designed for responsive control, precise tracking, and add
 
 ## ✋ Vertical Mouse
 
-![[Pasted image 20260710111621.png|268]]
+![[ergonomic-mouse-example.png|268]]
 
 A **vertical mouse** has an angled shape that positions the hand more like a handshake than a traditional flat mouse.
 
@@ -193,7 +193,7 @@ A **vertical mouse** has an angled shape that positions the hand more like a han
 
 ## 🔵 Trackball Mouse
 
-![[Pasted image 20260710111658.png|344]]
+![[ergonomic-mouse-example-2.png|344]]
 
 A **trackball mouse** stays in one place while you move the cursor by rotating a ball with your fingers or thumb.
 

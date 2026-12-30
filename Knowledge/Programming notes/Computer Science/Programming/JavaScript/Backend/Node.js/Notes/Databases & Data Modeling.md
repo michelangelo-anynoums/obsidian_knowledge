@@ -8,7 +8,7 @@ Start with **PostgreSQL**.
 
 > [!abstract] Data is organized into tables, rows, and columns.
 
-![[Pasted image 20261030071731.png|618]]
+![[database-schema-relationships-visualization.png|618]]
 
 ### Basic structure
 

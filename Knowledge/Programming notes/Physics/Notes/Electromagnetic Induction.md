@@ -2,7 +2,7 @@
 
 ## 1. **Electromagnetic Induction**
 
-![[Pasted image 20260722074716.png|444]]
+![[electromagnetic-induction-image.png|444]]
 
 **Electromagnetic induction** is the process where a **changing magnetic field** creates an **electric current**.
 

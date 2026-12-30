@@ -4,9 +4,9 @@
 
 > [!abstract] 📚 Storage Types — Explained! [Watch the video](https://www.youtube.com/watch?v=1vO9l1idWac)
 
-> [!abstract] **Every type of Hard Drive: ** [Explained!](https://www.youtube.com/watch?v=LqWvnzgXBhc)
+> [!abstract] **Every type of Hard Drive: ** ![Explained!](https://www.youtube.com/watch?v=LqWvnzgXBhc)
 
-![[Pasted image 20260719112100.png|630]]
+![[hdd-ssd-inside-comparation.png|630]]
 
 ---
 
@@ -14,7 +14,7 @@
 
 An **HDD** is a storage device that uses **magnetic technology** to store data on spinning disks (platters).
 
-> [!important] **Every HDD component: ** [Explained!](https://www.youtube.com/watch?v=dR832eyZ96o)
+> [!important] **Every HDD component: ** ![Explained!](https://www.youtube.com/watch?v=dR832eyZ96o)
 
 ### ⚙️ Key Characteristics
 
@@ -35,20 +35,20 @@ HDDs store information by changing the **magnetic orientation of tiny regions** 
 
 ### 🎥 Video References
 
-- [HDD Explained! — Video 1](https://www.youtube.com/watch?v=wtdnatmVdIg)
-- [HDD Explained! — Video 2](https://www.youtube.com/watch?v=Hvbpa2qvGxw)
+- ![HDD Explained! — Video 1](https://www.youtube.com/watch?v=wtdnatmVdIg)
+- ![HDD Explained! — Video 2](https://www.youtube.com/watch?v=Hvbpa2qvGxw)
 
 ### 🖼️ Internal Components & Images
 
-![[Pasted image 20261127115952.png|384]]
+![[hdd-logical-sectors-diagram-2.png|384]]
 
-![[Pasted image 20261127120115.png|390]]
+![[hdd-components-diagram.png|390]]
 
-![[Pasted image 20261127120239.png|390]]
+![[hdd-cylinders-sectors.png|390]]
 
-![[Pasted image 20261127120409.png]]
+![[hdd-writing-process-read-head.png]]
 
-![[Pasted image 20261127120417.png]]
+![[hdd-reading-data-read-head.png]]
 
 ---
 
@@ -67,13 +67,79 @@ A **SATA SSD** is a storage device that uses **NAND flash memory** to store data
 
 SSDs store data by **trapping electrical charges (electrons) inside tiny memory cells**.
 
-However, NAND flash memory has a limited number of write/erase cycles.
+### Flash Memory
 
-![[Pasted image 20261207170622.png|389]]
+> [!important] Flash memory is a type of **non-volatile memory**, meaning it keeps data even when the power is turned off.
 
-![[Pasted image 20261207170716.png|478]]
+> [!warning] It stores information by trapping electrical charges inside special memory cells. These charges represent binary data (0s and 1s).
 
-![[Pasted image 20261207171603.png|489]]
+#### 1. Main Types of Flash Memory
+
+##### NAND Flash
+
+- Stores data in memory cells connected in series (NAND strings).
+- Offers high storage capacity and fast writing and erasing.
+- Data is accessed in pages and erased in blocks.
+- Mainly used in SSDs, USB drives and memory cards.
+
+##### NOR Flash
+
+- Memory cells are connected in parallel.
+- Allows fast random access to individual memory locations.
+- Data can be read directly without accessing an entire block.
+- Mainly used for BIOS, firmware and embedded systems.
+
+#### 2. Flash Memory Storage Technologies
+
+There are two main technologies used to store electrical charges inside flash memory cells.
+
+![[slc-mlc-tlc-qlc-memory.png|441]]
+
+### Floating Gate (FG)
+
+- Uses a special conductive layer called a floating gate.
+- The floating gate is surrounded by insulating material.
+- Electrons are trapped inside this gate.
+- The trapped electrons change the electrical behaviour of the transistor.
+- The memory controller reads these changes to determine whether the cell stores a 0 or a 1.
+
+![[floating-gate-diagram.png|343]]
+
+![[floating-gates-diagram-inside.png|527]]
+
+**Key point:** Data is stored by trapping electrons inside a conductive floating gate.
+
+#### Charge Trap Flash (CTF)
+
+- Uses an insulating material instead of a conductive floating gate.
+- Usually uses silicon nitride to trap electrical charges.
+- Electrons are stored in small traps inside this insulating layer.
+- These charges change the transistor's electrical behaviour.
+- The memory controller reads these changes to determine the stored data.
+
+![[charge-trap-flash-digram.png|434]]
+
+**Key point:** Data is stored by trapping electrons inside an insulating material.
+
+#### 3. Floating Gate vs Charge Trap Flash
+
+|Feature|Floating Gate|CTF|
+|---|---|---|
+|Storage material|Conductive layer|Insulating layer|
+|Charge storage|Floating gate|Charge traps|
+|Structure|Conductive island|Insulating layer|
+|Main advantage|Well-established technology|Easier to scale in some 3D NAND designs|
+
+#### 4. Important Differences to Remember
+
+- **NAND and NOR** describe how memory cells are organised and accessed.
+- **Floating Gate and CTF** describe how electrical charges are stored inside memory cells.
+
+![[flash-memory-nand-nor-flash.png|495]]
+
+> [!abstract] Both Floating Gate and CTF technologies can be used in NAND flash memory.
+
+![[memory-logica-sectors.png|489]]
 #### 🔬 Why Does NAND Flash Wear Out?
 
 1. ⚡ **Electron movement:** Writing and erasing data moves electrons through a thin insulating layer.
@@ -85,9 +151,9 @@ However, NAND flash memory has a limited number of write/erase cycles.
 
 ### 🎥 Video References
 
-- [USB Memory Explained!](https://youtu.be/r2KaVfSH884)
-- [NAND Flash Memory Explained!](https://youtu.be/5Mh3o886qpg)
-- [SSD Explained!](https://youtu.be/yoTPMQ7aL8o)
+- ![USB Memory Explained!](https://youtu.be/r2KaVfSH884)
+- ![NAND Flash Memory Explained!](https://youtu.be/5Mh3o886qpg)
+- ![SSD Explained!](https://youtu.be/yoTPMQ7aL8o)
 
 ---
 
@@ -115,11 +181,11 @@ The main difference is the **interface and communication protocol**:
 
 ### 🎥 Video Reference
 
-- [M.2 SSD Explained!](https://youtu.be/HvfIeTieXOI)
+- ![M.2 SSD Explained!](https://youtu.be/HvfIeTieXOI)
 
 ### 🖼️ Image
 
-![[Pasted image 20261022061603.png|516]]
+![[motherboard-nvme-ssd-image.png|516]]
 
 ---
 

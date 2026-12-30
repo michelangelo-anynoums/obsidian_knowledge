@@ -1,6 +1,6 @@
 **Node.js** is a runtime environment built on Chrome's _V8 JavaScript engine_ that allows you to run JavaScript on the server side. It’s **asynchronous** and **event-driven**, which makes it ideal for building fast, scalable network applications. Unlike traditional server-side languages, Node.js uses a **single-threaded** event loop to handle multiple concurrent connections, which is great for I/O-heavy applications (like web servers).
 
-![[nodejs_logo.svg]]
+![[node-js-logo-image.svg]]
 
 Key **concepts** in Node.js:
 

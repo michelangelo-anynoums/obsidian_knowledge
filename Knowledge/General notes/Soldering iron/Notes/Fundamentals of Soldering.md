@@ -43,7 +43,7 @@
 ## Physics concepts
 
 
-![[Pasted image 20260828144850.png|509]]
+![[wetting-example-image.png|509]]
 
 # Wetting, Surface Tension, and Capillarity
 
@@ -64,7 +64,7 @@
 - Example: **small water drops are nearly spherical**.
 - Surface tension also allows some small insects to **walk on water**.
 
-![[Pasted image 20260828145220.png|433]]
+![[wetting-definition.png|433]]
 
 ### 3. Capillarity
 
@@ -75,6 +75,6 @@
 - Example: **water rises in a thin glass tube**.
 - Capillarity helps plants **move water from their roots to their leaves**.
 
-![[Pasted image 20260828145416.png|531]]
+![[wetting-definition-2.png|531]]
 
 ---

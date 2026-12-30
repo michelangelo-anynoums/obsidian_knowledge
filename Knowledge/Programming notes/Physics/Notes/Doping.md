@@ -1,4 +1,4 @@
-![[Pasted image 20260730115011.png|484]]
+![[moleculas-density.png|484]]
 
 # 8.4 Doping
 

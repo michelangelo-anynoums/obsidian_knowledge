@@ -1,4 +1,4 @@
-![[Git_logo.png]]
+![[git-logo-image.png]]
 
 
 ## **Git – Short Introduction**

@@ -1,6 +1,6 @@
 # 5.1 Electric Fields
 
-![[Pasted image 20260722073050.png|697]]
+![[electrical-collision-positive-negative.png|697]]
 ## 1. **Electric Field**
 
 An **electric field** is the **space around a charged object** where other charges feel an electric force.
@@ -12,9 +12,9 @@ An **electric field** is the **space around a charged object** where other charg
 
 > **An electric field allows charges to interact even when they are not touching.**
 
-![[Pasted image 20260722072815.png|404]]
+![[electromagnetism-image.png|404]]
 
-![[Pasted image 20260722072950.png|536]]
+![[magnetic-field.png|536]]
 
 ---
 
@@ -56,7 +56,7 @@ This happens because of the **electric field**.
 
 A balloon rubbed on your hair sticks to a wall because of **electric forces** acting without contact.
 
-![[Pasted image 20260722073531.png|411]]
+![[strcuture-electric-field.png|411]]
 
 ---
 

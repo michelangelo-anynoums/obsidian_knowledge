@@ -6,9 +6,9 @@
 - They provide wide coverage but usually have less range.
 - They are common in Wi-Fi routers and mobile devices.
 
-![[Pasted image 20260723131427.png|482]]
+![[directional-omnidirectional-antenna.png|482]]
 
-![[Pasted image 20260723131535.png|470]]
+![[dipole-vs-monopole-antenna.png|470]]
 ## **Directional Antennas**
 
 - **Directional antennas** focus signals in one specific direction.
@@ -27,7 +27,7 @@
 - Walls, water, and human bodies can weaken signals.
 - More absorption means a weaker connection.
 
-![[Pasted image 20260723132042.png|545]]
+![[light-absorption-reflection-transmission.png|545]]
 
 ## **Diffraction**
 
@@ -35,4 +35,4 @@
 - It allows signals to reach areas without a direct path.
 - The signal becomes weaker after diffraction.
 
-![[Pasted image 20260723132355.png|332]]
+![[cellular-tower-radio-waves-diagram.png|332]]

@@ -2,9 +2,9 @@
 
 > [!abstract] Overview A computer display converts visual information into images using different technologies. These technologies affect picture quality, contrast, color accuracy, brightness, response time, and power consumption.
 
-> [!important] **YouTube reference 1:** [Display types explained](https://www.youtube.com/watch?v=YoMKsMOBflA)
+> [!important] **YouTube reference 1:** ![Display types explained](https://www.youtube.com/watch?v=YoMKsMOBflA)
 
-> [!important] **YouTube reference 2:** [Display types explained](https://www.youtube.com/watch?v=02WxFmHmQOk)
+> [!important] **YouTube reference 2:** ![Display types explained](https://www.youtube.com/watch?v=02WxFmHmQOk)
 
 
 > [!fire] *How does it work?* [Explained!](https://www.youtube.com/watch?v=xAMhX3Drq14)
@@ -41,13 +41,65 @@ The following technologies commonly use this approach:
 
 > [!important] Key Concept **IPS, TN, and VA are LCD panel technologies. LED is a backlighting technology.** An IPS monitor, for example, can use an LED backlight. These terms describe different parts of the display, so they are not competing technologies.
 
+### 🖥️ Screen Resolutions
+
+| Abbreviation | Resolution  | Name                   |
+| ------------ | ----------- | ---------------------- |
+| **SD**       | 720 × 480   | Standard Definition    |
+| **HD**       | 1280 × 720  | 720p (High Definition) |
+| **FHD**      | 1920 × 1080 | Full HD                |
+| **QHD**      | 2560 × 1440 | Quad HD (2K)           |
+| **WQHD**     | 3440 × 1440 | Ultra-wide QHD         |
+| **UHD / 4K** | 3840 × 2160 | Ultra HD               |
+| **5K**       | 5120 × 2880 | 5K UHD                 |
+| **8K**       | 7680 × 4320 | 8K UHD                 |
+
+#### 📌 Quick Reference
+
+- 🟢 **HD** – Basic resolution.
+- 🔵 **FHD** – Common monitor and laptop resolution.
+- 🟣 **QHD** – Sharper image, popular for gaming.
+- 🟠 **4K** – High-detail displays.
+- 🔴 **8K** – Ultra-high resolution.
+
+> [!TIP] Remember Higher resolution = More pixels = More image detail (assuming the same screen size).
+
 ---
+
+### 🔄 Monitor Refresh Rates (Hz)
+
+**Refresh Rate (Hz)** indicates how many times per second a monitor updates its image. Higher refresh rates provide smoother motion.
+
+##### 🖥️ Common Refresh Rates
+
+|Refresh Rate|Description|Best For|
+|---|---|---|
+|**60 Hz**|Standard|Office & everyday use|
+|**75 Hz**|Enhanced|Everyday use|
+|**120 Hz**|Smooth|Gaming & multimedia|
+|**144 Hz**|High refresh|Competitive gaming|
+|**165 Hz**|Very smooth|Gaming|
+|**180 Hz**|High performance|Gaming|
+|**240 Hz**|Ultra smooth|Competitive gaming|
+|**360 Hz**|Extreme|Professional esports|
+|**500 Hz+**|Enthusiast|High-end competitive gaming|
+
+##### 📌 Quick Reference
+
+- 🟢 **60–75 Hz** – Basic use.
+- 🔵 **120–165 Hz** – Smooth everyday experience.
+- 🟣 **180–240 Hz** – High-performance gaming.
+- 🔴 **360 Hz+** – Competitive esports.
+
+> [!TIP] Remember Higher Hz = Smoother motion = Better responsiveness.
+> 
+> **Hz ≠ FPS:** Refresh rate is what your monitor can display; FPS is how many frames your graphics card produces.
 
 ## 💡 01 — LCD (Liquid Crystal Display)
 
 An **LCD** creates images by controlling how much light passes through liquid crystals. It requires a separate light source in conventional displays.
 
-![[Pasted image 20261022054917.png|291]]
+![[lcd-screen-inside-3.png|291]]
 ### How It Works
 
 1. The backlight produces light.
@@ -86,7 +138,7 @@ An **LCD** creates images by controlling how much light passes through liquid cr
 
 An **LED display**, in the context of most computer monitors, is an LCD that uses LEDs for its backlight.
 
-![[Pasted image 20261022055151.png|357]]
+![[mini-led-working-inside.png|357]]
 
 ### How It Works
 
@@ -121,7 +173,7 @@ The liquid crystals still form the image. The difference is that LEDs provide th
 
 IPS is an LCD panel technology designed to provide consistent colors and wide viewing angles.
 
-![[Pasted image 20261022055351.png|332]]
+![[ips-vs-tn-comparation.png|332]]
 
 ### How It Works
 
@@ -160,7 +212,7 @@ The liquid crystals rotate primarily within the plane of the panel to control ho
 
 TN is an older LCD panel technology known for its fast pixel response and relatively low manufacturing cost.
 
-![[Pasted image 20261022055430.png|456]]
+![[ua-ips-tn-screen-technology.png|456]]
 ### How It Works
 
 The liquid crystals twist to control how much light passes through the panel. Applying an electric field changes their orientation and adjusts the amount of transmitted light.
@@ -200,7 +252,7 @@ The liquid crystals twist to control how much light passes through the panel. Ap
 
 VA is an LCD panel technology known for its high contrast and deeper blacks than many conventional IPS and TN panels.
 
-![[Pasted image 20261022055645.png|492]]
+![[va-vs-ips-comparation.png|492]]
 ### How It Works
 
 When controlling light, the liquid crystals align more vertically relative to the panel when in their resting state. Their orientation changes under an electric field, regulating how much backlight passes through.
@@ -241,7 +293,7 @@ This arrangement can block light effectively, producing darker black areas.
 OLED is a display technology in which each pixel produces its own light. It does not need a separate backlight.
 
 
-![[Pasted image 20261022055922.png|478]]
+![[led-vs-oled-comparation.png|478]]
 ### How It Works
 
 Each pixel contains light-emitting organic materials. Electrical current makes these materials emit light, and each pixel can be controlled independently.
@@ -284,7 +336,7 @@ When a pixel needs to display black, it can turn off completely.
 
 Mini-LED is a backlighting technology that uses many very small LEDs behind an LCD panel.
 
-![[Pasted image 20261022060059.png|496]]
+![[mini-led-vs-lcd-screen-comparation.png|496]]
 ### How It Works
 
 Instead of relying on a small number of broad lighting areas, Mini-LED uses many LEDs grouped into local-dimming zones.
@@ -326,7 +378,7 @@ These zones can become brighter or darker independently to improve contrast and 
 
 QLED generally refers to an LCD display that uses quantum dots to improve color reproduction and brightness.
 
-![[Pasted image 20261022060307.png|336]]
+![[oled-vs-qled-comparation.png|336]]
 ### How It Works
 
 A blue LED backlight shines through a quantum-dot layer. These tiny semiconductor particles convert some of that light into carefully controlled colors, helping the display produce a wider range of colors.
@@ -366,7 +418,7 @@ The display still uses an LCD panel to form the image.
 
 QD-OLED combines OLED light emission with quantum-dot color conversion.
 
-![[Pasted image 20261022060510.png]]
+![[mini-led-screen-inside.png]]
 ### How It Works
 
 A blue OLED light source illuminates a quantum-dot layer that converts some of the light into red and green. Blue light provides the blue component. The display controls individual pixels to form the image.
@@ -406,7 +458,7 @@ Unlike conventional LCD, QD-OLED does not need a separate LCD layer and backligh
 
 MicroLED is a self-emissive display technology that uses microscopic inorganic LEDs to create individual pixels.
 
-![[Pasted image 20261022060646.png|567]]
+![[oled-lcd-micro-led-comparation.png|567]]
 ### How It Works
 
 Each pixel contains tiny red, green, and blue light-emitting elements. Like OLED, MicroLED can control each pixel independently, but it uses inorganic LED materials instead of organic OLED materials.
@@ -455,15 +507,5 @@ Each pixel contains tiny red, green, and blue light-emitting elements. Like OLED
 |QLED|Quantum-dot LCD + backlight|Bright, vivid colors|
 |QD-OLED|OLED + quantum-dot color conversion|Contrast and color|
 |MicroLED|Self-emissive inorganic LEDs|Brightness and contrast potential|
-
----
-
-## 🔗 References
-
-- RTINGS — Monitor Reviews and Display Technology
-- BenQ — Monitor Technology and Buying Guides
-- Samsung Display — Display Technology
-- LG Display — Display Technology
-- VESA — DisplayPort and Display Standards
 
 ---

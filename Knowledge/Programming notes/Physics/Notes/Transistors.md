@@ -1,5 +1,5 @@
 
-![[Pasted image 20260720143612.png|440]]
+![[transistors-image.png|440]]
 
 # 4.6 Transistors (MOST IMPORTANT)
 
@@ -24,13 +24,13 @@ Modern computers contain **billions of transistors** because they are the basic 
 A light switch controls electricity in a house.  
 A transistor does the same thing, but much faster and at a microscopic scale.
 
-![[Pasted image 20260721131143.png|302]]
+![[silicon-chemical-element.png|302]]
 
-![[Pasted image 20260721131317.png|412]]
+![[phosphorus-chemical-element.png|412]]
 
-![[Pasted image 20260721131453.png|299]]
+![[boron-chemical-element.png|299]]
 
-![[Pasted image 20260721132207.png|697]]
+![[n-type-vs-p-type-semiconductor.png|697]]
 
 - **N-type**: Doped to have extra **electrons** (negative carriers). Think "N" for **Negative**.
     
@@ -72,7 +72,7 @@ A transistor can switch between these states **billions of times per second**.
 Input signal → Transistor → Current ON/OFF
 ```
 
-![[Pasted image 20260720143601.png|480]]
+![[transistor-components.png|480]]
 
 ---
 

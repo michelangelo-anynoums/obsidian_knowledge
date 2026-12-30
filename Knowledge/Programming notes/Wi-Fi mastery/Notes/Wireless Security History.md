@@ -3,7 +3,7 @@
 > [!important]  *Wireless Security History: *[Reference](https://www.youtube.com/watch?v=r_At4vSoVI4)
 
 
-![[Pasted image 20260730112912.png|495]]
+![[wifi-security-wep-wpa-wpa2-wpa3.png|495]]
 ## WEP (Wired Equivalent Privacy)
 
 - **WEP** was the **first Wi-Fi security protocol** (1997).

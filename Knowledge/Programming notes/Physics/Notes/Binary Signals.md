@@ -1,6 +1,6 @@
 # 7.1 Binary Signals
 
-![[Pasted image 20260728115547.png|378]]
+![[folder-image.png|378]]
 
 ## What are Binary Signals?
 

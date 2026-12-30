@@ -11,7 +11,7 @@
 
 **Examples:** Copper, aluminum, silver.
 
-![[Pasted image 20260729091649.png|556]]
+![[electrical-condictors-vs-insulators.png|556]]
 
 ---
 
@@ -42,7 +42,7 @@ Where:
 - **t** = time (s)
     
 
-![[Pasted image 20260729091743.png|538]]
+![[direction-electrons-wire.png|538]]
 
 ---
 
@@ -75,7 +75,7 @@ Some materials let current flow very easily because they have **low resistance**
 |**Copper**|Very low|House wiring|
 |**Aluminum**|Low|Power lines|
 
-![[Pasted image 20260729092005.png|460]]
+![[resistor-component-label-explained.png|460]]
 
 ---
 

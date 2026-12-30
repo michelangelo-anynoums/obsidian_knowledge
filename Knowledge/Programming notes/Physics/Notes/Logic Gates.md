@@ -1,4 +1,4 @@
-![[Pasted image 20260728115926.png|547]]
+![[logical-gates-comparation.png|547]]
 
 # 7.2 Logic Gates
 
@@ -36,7 +36,7 @@ The **AND** gate gives **1** only if **both inputs are 1**.
 |1|0|0|
 |1|1|1|
 
-![[Pasted image 20260728120221.png|563]]
+![[logical-or-gate-coils.png|563]]
 ### Easy Example
 
 A door opens only if **two keys** are used.

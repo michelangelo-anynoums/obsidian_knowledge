@@ -1,6 +1,6 @@
 # Signal Strength + Noise
 
-![[Pasted image 20260723130735.png]]
+![[diffraction-scattering-shadow-zones-electro-magnetic-waves.png]]
 
 ## **RSSI (Received Signal Strength Indicator)**
 

@@ -1,6 +1,6 @@
-![[Pasted image 20260723123118.png|697]]
+![[wire-electromagnetic-field-propagation.png|697]]
 
-![[Pasted image 20260723123349.png]]
+![[low-high-frequency-2.png]]
 
 1. # 6.2 Frequency
     

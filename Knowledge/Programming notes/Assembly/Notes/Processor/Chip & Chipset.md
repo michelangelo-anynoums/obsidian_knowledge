@@ -3,7 +3,7 @@
 > [!abstract] 🧠 Big picture Chips are the electronic components that perform tasks. A chipset connects and coordinates different hardware components so they can work together.
 
 ---
-![[Pasted image 20261127132616.png|500]]
+![[chipset-image-example.png|500]]
 ## 🔹 1. What is a chip?
 
 A **chip (Integrated Circuit – IC)** is a tiny electronic circuit built on a semiconductor material, usually silicon.

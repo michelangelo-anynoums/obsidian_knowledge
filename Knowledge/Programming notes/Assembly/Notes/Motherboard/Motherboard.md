@@ -2,19 +2,19 @@
 
 > [!abstract] 💡 What is a Motherboard? The **motherboard** is the main circuit board of a computer. It connects all hardware components and allows them to communicate.
 
-![[Pasted image 20261022061749.png]]
+![[motherboard-components-identified.png]]
 
 🎥 **Video references:**
 
-- [Motherboard Components Explained](https://www.youtube.com/watch?v=jfKOl1W8Ml4)
-- [Every Computer Component Explained](https://youtu.be/VHhAZx4EvM8)
+- ![Motherboard Components Explained](https://www.youtube.com/watch?v=jfKOl1W8Ml4)
+- ![Every Computer Component Explained](https://youtu.be/VHhAZx4EvM8)
 - [Important Motherboard Components](https://www.youtube.com/watch?v=rvwRprW9dOU)
 - [Motherboard Form Factors](https://www.youtube.com/watch?v=S6oFTxss5mY)
 - [Laptop brand advantages](https://www.youtube.com/watch?v=FeJR4HRPWwo)
 
 ## 1. 🔩 Main Components
 
-![[Pasted image 20261022061822.png]]
+![[motherboard-components-identified-2.png]]
 
 |Component|Function|
 |---|---|
@@ -97,6 +97,16 @@ Common PCIe sizes:
 |PCIe x4|Expansion cards / SSDs|
 |PCIe x8|Specialized expansion cards|
 |PCIe x16|Graphics cards|
+
+### 1. What is PCIe?
+
+- **Topic:** Introduction to PCIe and how it works.
+- **Video:** ![What is PCIe?](https://www.youtube.com/watch?v=V9eUEjhgxRE)
+
+### 2. PCIe Generations
+
+- **Topic:** Different PCIe versions and their differences.
+- **Video:** [PCIe Versions](https://www.youtube.com/watch?v=2seZLR5nz8s)
 
 ## 7. 📐 Motherboard Form Factors
 

@@ -1,4 +1,4 @@
-![[Pasted image 20261127130504.png|473]]
+![[java-compilation-flow.png|473]]
 
 # ☕ Java Execution Process
 

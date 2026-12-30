@@ -1,4 +1,4 @@
-![[Pasted image 20260722073914.png]]
+![[magnetic-field-magnet.png]]
 
 # 5.2 Magnetic Fields
 
@@ -15,10 +15,10 @@ A **magnetic field** is the **space around a magnet or a moving electric charge*
 
 
 
-![[Pasted image 20260722074030.png|480]]
+![[wire-coil-magnetic-field.png|480]]
 
 
-![[Pasted image 20260722074053.png|493]]
+![[earth-magnetic-field.png|493]]
 
 ---
 

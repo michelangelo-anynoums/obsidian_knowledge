@@ -1,4 +1,4 @@
-![[Pasted image 20260720142537.png|416]]
+![[diodes-images-lightbulbs.png|416]]
 
 # 4.5 Diodes
 
@@ -107,7 +107,7 @@ Common protection uses:
 
 A motor can create a sudden voltage spike when it is switched off. A diode connected across the motor absorbs this spike and protects the circuit.
 
-![[Pasted image 20260720143433.png|671]]
+![[diode-anode-cathode-lightbulb.png|671]]
 
 ---
 

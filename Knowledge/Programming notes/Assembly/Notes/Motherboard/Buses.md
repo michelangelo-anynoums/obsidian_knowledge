@@ -71,5 +71,5 @@ _Theoretical bandwidth, assuming one transfer per clock cycle._
 
 ## 🎥 References
 
-- [▶️ PC Buses – Video 1](https://www.youtube.com/watch?v=GZKqwWHaJ5c)
-- [▶️ PC Buses – Video 2](https://www.youtube.com/watch?v=VvEikwvyN8k&t=216s)
+- ![▶️ PC Buses – Video 1](https://www.youtube.com/watch?v=GZKqwWHaJ5c)
+- ![▶️ PC Buses – Video 2](https://www.youtube.com/watch?v=VvEikwvyN8k&t=216s)

@@ -2,7 +2,7 @@
 
 # 5.4 Electromagnetic Waves
 
-![[Pasted image 20260722080849.png|555]]
+![[electro-magnetic-wave-propogation.png|555]]
 
 ## 1. **Electromagnetic Waves**
 
@@ -60,7 +60,7 @@ Examples:
 - Radio waves travel through space to satellites.
     
 
-![[Pasted image 20260722081330.png|411]]
+![[header-electromagnetic-waves-2.png|411]]
 
 ---
 

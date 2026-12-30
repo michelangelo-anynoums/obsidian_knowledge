@@ -10,9 +10,9 @@
 
 ## 🔩 Mechanical Keyboards
 
-![[Pasted image 20260710100515.png]]
+![[optical-keyboard-example.png]]
 
-![[keychroncherrymechanicalstandardredswitchgif2-1648889740616.gif]]
+![[mechanical-key-animated.gif]]
 
 A **mechanical keyboard** has a separate mechanical switch under each key. These switches make typing feel more precise and can last a long time.
 
@@ -35,9 +35,9 @@ A **mechanical keyboard** has a separate mechanical switch under each key. These
 
 ## ➖ Linear Switches
 
-![[Pasted image 20260710102037.png|368]]
+![[mechanical-linear-key-inside.png|368]]
 
-![[Pasted image 20260710102130.png|381]]
+![[mechanical-linear-key-keyboard.png|381]]
 
 Linear switches move **smoothly from top to bottom**, without a noticeable bump or click.
 
@@ -64,9 +64,9 @@ Linear switches move **smoothly from top to bottom**, without a noticeable bump 
 
 ## 🟤 Tactile Switches
 
-![[Pasted image 20260710103032.png|384]]
+![[mechanical-linear-key-inside-2.png|384]]
 
-![[Pasted image 20260710103101.png|453]]
+![[optical-keyboard-example-3.png|453]]
 
 Tactile switches have a small **bump that you can feel** when pressing a key. This helps you notice when the key activates.
 
@@ -92,9 +92,9 @@ Tactile switches have a small **bump that you can feel** when pressing a key. Th
 
 ## 🔊 Clicky Switches
 
-![[Pasted image 20260710103211.png|402]]
+![[mechanical-linear-key-inside-3.png|402]]
 
-![[Pasted image 20260710103241.png|219]]
+![[mechanical-linear-key.png|219]]
 
 Clicky switches provide a noticeable tactile response and an audible **click sound** when pressed.
 
@@ -120,11 +120,11 @@ Clicky switches provide a noticeable tactile response and an audible **click sou
 
 ## 🧽 Membrane Keyboards
 
-![[Pasted image 20260710101555.png|523]]
+![[membrane-keyboard-example.png|523]]
 
-![[Pasted image 20260710101717.png|369]]
+![[membrane-keyboard-key.png|369]]
 
-![[Pasted image 20260710101839.png|336]]
+![[membrane-keyboard-inside.png|336]]
 
 A **membrane keyboard** uses layers of material and usually rubber domes to register key presses. The keys often feel softer than mechanical keys.
 
@@ -148,9 +148,9 @@ A **membrane keyboard** uses layers of material and usually rubber domes to regi
 
 ## 💡 Optical Keyboards
 
-![[Pasted image 20260710102603.png|382]]
+![[optical-key-keyboard.png|382]]
 
-![[Pasted image 20260710102652.png|422]]
+![[optical-keyboard-example-2.png|422]]
 
 An **optical keyboard** uses light to detect when a key is pressed. Instead of relying only on a traditional metal electrical contact, the switch detects a change in a light signal.
 
@@ -174,7 +174,7 @@ An **optical keyboard** uses light to detect when a key is pressed. Instead of r
 
 ## 🖐️ Ergonomic Keyboards
 
-![[Pasted image 20260710102824.png|344]]
+![[ergonomic-keyboard-example.png|344]]
 
 An **ergonomic keyboard** is designed to make typing more comfortable by encouraging a more natural hand, wrist, or arm position.
 

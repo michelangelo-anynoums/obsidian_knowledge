@@ -4,7 +4,7 @@
 
 A **sequential circuit** is a digital circuit whose **output depends on:**
 
-![[Pasted image 20260728121501.png]]
+![[combination-vs-sequential-circuit.png]]
 
 - The **current input**
     

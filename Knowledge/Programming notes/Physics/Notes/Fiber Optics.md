@@ -1,4 +1,4 @@
-![[Pasted image 20260801084141.png]]
+![[fiber-optics-cable.png]]
 
 # 9.4 Fiber Optics
 

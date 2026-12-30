@@ -51,7 +51,7 @@
 - Path and permissions: When you work with files or folders, ensure you have the correct permissions and use absolute paths if necessary.
     
 - Practice minimal steps: Start with simple commands (listing files, checking services) before building longer scripts.
-![[powershell_icon.webp]]
+![[powershell-logo.webp]]
 ## What You Will Learn: Functions in PowerShell
 
 - How to define a simple **function** with a name and a body of commands.

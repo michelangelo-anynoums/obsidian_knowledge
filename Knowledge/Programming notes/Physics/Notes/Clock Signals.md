@@ -2,7 +2,7 @@
 
 ## What is a Clock Signal?
 
-![[Pasted image 20260728121837.png|505]]
+![[clock-signals-comparation.png|505]]
 
 A **clock signal** is a regular **electrical pulse** that controls the timing of a computer.
 

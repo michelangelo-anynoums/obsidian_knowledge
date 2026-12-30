@@ -8,7 +8,14 @@
   "rightRibbon": [],
   "titleBar": [],
   "statusBar": [],
-  "pageHeader": [],
+  "pageHeader": [
+    {
+      "id": "outline:open",
+      "icon": "lucide-list",
+      "name": "Outline: Show outline",
+      "mode": "any"
+    }
+  ],
   "macros": [],
   "explorer": [],
   "emptyState": [],

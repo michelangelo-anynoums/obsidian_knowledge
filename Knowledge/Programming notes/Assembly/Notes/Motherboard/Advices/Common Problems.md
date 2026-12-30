@@ -1,6 +1,6 @@
 # Theory
 
-![[Pasted image 20260828144140.png|482]]
+![[slow-loading-image.png|482]]
 
 ## Common Problems
 

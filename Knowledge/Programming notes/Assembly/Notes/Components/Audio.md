@@ -2,7 +2,7 @@
 
 > [!abstract] 💡 What is an audio device? An audio device allows a computer to record, process, transmit or reproduce sound.
 
-![[Pasted image 20261206095736.png|258]]
+![[speakers-image-example.png|258]]
 ## 🔊 1. Audio Devices
 
 |Device|Function|
@@ -57,7 +57,7 @@ _Colour conventions are common on PC audio connections, but may vary by device._
 
 ## ⚙️ 4. How Do Speakers Work?
 
-![[Pasted image 20261206095434.png|367]]
+![[dynamic-speaker-components.png|367]]
 
 ![[how-do-speakers-work-animated-diagram.gif|599]]
 Speakers convert electrical signals into sound waves.
@@ -88,7 +88,7 @@ Vibrations
 - Cone → Moves air to produce sound.
 - Surround → Allows the cone to move.
 
-![[Pasted image 20261206095514.png|373]]
+![[dynamic-speaker-flow.png|373]]
 ## 📚 5. Important Audio Terms
 
 |Term|Meaning|
@@ -109,11 +109,11 @@ Vibrations
 |DAC|Digital-to-Analog Converter|
 |ADC|Analog-to-Digital Converter|
 
-![[Pasted image 20261206095152.png|357]]
+![[mono-vs-stereo-audio.png|357]]
 
-![[Pasted image 20261206095204.png|362]]
+![[mono-vs-stereo-sound.png|362]]
 
-![[Pasted image 20261206095216.png|485]]
+![[mono-vs-stereo-sound-2.png|485]]
 
 ## 🔊 Audio & Sound Levels
 
@@ -121,7 +121,7 @@ Vibrations
 
 > [!important] The human ear typically detects sounds from **0 dB to 120–130 dB**.
 
-![[Pasted image 20261206100347.png|600]]
+![[human-hearing-range-spectrum.png|600]]
 
 |Sound Level|Description|
 |---|---|
@@ -159,7 +159,7 @@ Common audio devices used with a computer:
 |Sensitivity (dB)|How efficiently headphones convert electrical power into sound|
 |Stereo|Two audio channels (left and right)|
 |Surround Sound|Multiple channels for spatial audio|
-![[Pasted image 20261206100334.png]]
+![[audio-spectrum.png]]
 ## 🎵 6. Sample Rate & Bit Depth
 
 **Sample Rate:** How many times per second audio is sampled.

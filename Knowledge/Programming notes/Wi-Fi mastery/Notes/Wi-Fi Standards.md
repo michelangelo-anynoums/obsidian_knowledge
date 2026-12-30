@@ -1,4 +1,4 @@
-![[Pasted image 20260728123021.png|601]]
+![[evolution-wifi-standards.png|601]]
 
 # Wi-Fi Standards
 

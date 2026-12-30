@@ -1,5 +1,7 @@
 # Dust Accumulation
 
+![[dust-accumulation-gpu-visualization.png]]
+
 ## Higher Temperatures
 
 **Dust** blocks airflow and covers cooling parts. This causes **higher temperatures** inside the computer.
@@ -11,3 +13,5 @@ When the computer gets hotter, the **fans spin faster** to cool it down. This cr
 ## Reduced Performance
 
 High temperatures can make the CPU or GPU **slow down** to prevent damage. This leads to **reduced performance**.
+
+---

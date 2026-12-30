@@ -33,7 +33,7 @@
 ### Types of flux
 
 
-![[Pasted image 20260719115552.png|357]]
+![[solder-paster-soldering-iron.png|357]]
 #### Rosin
 
 - Most **common** for electronics.
@@ -41,7 +41,7 @@
 - Works well and is easy to use.
     
 
-![[Pasted image 20260719115641.png|389]]
+![[flux-image-example.png|389]]
 #### No-clean
 
 - Leaves **very little residue**.
@@ -49,7 +49,7 @@
 - Usually **does not need cleaning**.
     
 
-![[Pasted image 20260719115902.png|400]]
+![[flux-image-example-2.png|400]]
 #### Water-soluble
 
 - Cleans very well.
@@ -58,7 +58,7 @@
     
 
 
-![[Pasted image 20260719115501.png|479]]
+![[pcb-plate.png|479]]
 ## PCB basics
 
 - A **PCB (Printed Circuit Board)** holds and connects electronic components.

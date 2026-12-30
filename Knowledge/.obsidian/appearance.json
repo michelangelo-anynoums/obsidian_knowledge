@@ -4,5 +4,7 @@
   "textFontFamily": "Quicksand Medium",
   "baseFontSize": 18,
   "interfaceFontFamily": "Quicksand Medium",
-  "showRibbon": true
+  "showRibbon": true,
+  "showViewHeader": true,
+  "nativeMenus": false
 }

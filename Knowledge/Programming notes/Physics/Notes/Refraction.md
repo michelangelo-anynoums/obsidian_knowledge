@@ -9,7 +9,7 @@
 
 > **Example:** A straw in a glass of water looks bent because of **refraction**.
 
-![[Pasted image 20260801083912.png|435]]
+![[refraction-comparation-image.png|435]]
 
 ---
 

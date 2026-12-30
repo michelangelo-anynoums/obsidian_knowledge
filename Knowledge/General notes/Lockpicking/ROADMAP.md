@@ -1,9 +1,9 @@
 # Lock Types, Security Features, and Common Vulnerabilities
 
-![[Pasted image 20260711104436.png|370]]
+![[lockpicking-cylinder-lock-tools.png|370]]
 ## 1. Pin Tumbler Cylinder Locks
 
-![[Pasted image 20260705115142.png|321]]
+![[cylinder-lock-example.png|321]]
 
 ### Examples
 
@@ -33,11 +33,11 @@ Pins inside the lock must align at a specific height for the cylinder to rotate.
 - Tight manufacturing tolerances
     
 
-![[Pasted image 20260705114827.png|407]]
+![[cylinder-lock-pin-types.png|407]]
 
-![[Pasted image 20260705114938.png|450]]
+![[pin-types-cylinder-lock.png|450]]
 
-![[Pasted image 20260705114908.png|181]]
+![[cylinder-lock-pin-inside.png|181]]
 ### Common Vulnerabilities
 
 - Poor manufacturing tolerances
@@ -62,9 +62,9 @@ Pins inside the lock must align at a specific height for the cylinder to rotate.
 
 https://youtu.be/rdkkxUwkttM
 
-![[Pasted image 20260711103826.png|487]]
+![[pin-tumpler-vs-wafer-lock.png|487]]
 
-![[Pasted image 20260711103954.png|283]]
+![[wafer-lock-keys.png|283]]
 
 ![[Pasted image 20260711104135.png|430]]
 ### Examples

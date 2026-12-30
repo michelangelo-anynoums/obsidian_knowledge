@@ -1,4 +1,4 @@
-![[Pasted image 20260801083157.png|506]]
+![[light-reflection-image.png|506]]
 
 # 9.2 Reflection
 
@@ -26,7 +26,7 @@ Where:
 - **$\theta_i$** = angle of incidence
 - **$\theta_r$** = angle of reflection
 
-![[Pasted image 20260801083312.png|499]]
+![[mirror-reflection-light.png|499]]
 
 ---
 
@@ -38,7 +38,7 @@ Where:
 
 > **Example:** Internet signals travel through **fiber optic cables** using reflected light.
 
-![[Pasted image 20260801083538.png|567]]
+![[fiber-cable-inside-image.png|567]]
 
 ---
 

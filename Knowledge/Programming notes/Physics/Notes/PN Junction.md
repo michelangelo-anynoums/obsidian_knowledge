@@ -4,7 +4,7 @@
 
 A **PN junction** is formed when a **P-type semiconductor** and an **N-type semiconductor** are joined together.
 
-![[Pasted image 20260730115917.png|595]]
+![[semiconductor-depletion-region.png|595]]
 
 It is the basic structure used to create **diodes** and **transistors**.
 

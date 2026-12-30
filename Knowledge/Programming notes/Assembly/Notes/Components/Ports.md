@@ -37,7 +37,7 @@ USB4     → Up to 40 Gbps (depending on version)
 - **USB-B** – Commonly used for printers and other peripherals.
 - **USB-C** – Modern, reversible connector supporting data, charging, and video.
 
-![[Pasted image 20261130131916.png|399]]
+![[usb-cables-types.png|399]]
 
 ## ⚡ USB Versions
 
@@ -49,7 +49,7 @@ USB4     → Up to 40 Gbps (depending on version)
 
 > [!tip] **Remember** USB connector type (A, B, C) is different from USB version (2.0, 3.0, 3.2, USB4). The connector shape does not necessarily indicate its speed.
 
-![[Pasted image 20261130131813.png|502]]
+![[usb-port-colors-comparation.png|502]]
 
 🎥 **Video reference:** [USB Ports Explained](https://www.youtube.com/watch?v=nBuww59lvHM)
 
@@ -94,6 +94,6 @@ Bluetooth → Wireless peripherals
 
 ## 🎥 References
 
-- [▶️ PC Ports – Video 1](https://www.youtube.com/watch?v=fkCDXw4NzX8)
-- [▶️ PC Ports – Video 2](https://www.youtube.com/watch?v=El2ulWpN-pk)
-- [▶️ PC Ports – Video 3](https://www.youtube.com/watch?v=W-5kcUVuHMA)
+- ![▶️ PC Ports – Video 1](https://www.youtube.com/watch?v=fkCDXw4NzX8)
+- ![▶️ PC Ports – Video 2](https://www.youtube.com/watch?v=El2ulWpN-pk)
+- ![▶️ PC Ports – Video 3](https://www.youtube.com/watch?v=W-5kcUVuHMA)

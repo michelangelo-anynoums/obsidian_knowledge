@@ -10,7 +10,7 @@ Noise makes it **harder to receive or understand information**.
 - Crackling during a phone call.
 - Electrical interference from nearby devices.
 
-![[Pasted image 20260723124534.png|565]]
+![[computer-tv-transmission.png|565]]
 
 ---
 

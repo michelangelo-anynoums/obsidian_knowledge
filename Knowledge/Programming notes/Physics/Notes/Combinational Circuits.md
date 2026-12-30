@@ -1,6 +1,6 @@
 # 7.3 Combinational Circuits
 
-![[Pasted image 20260728121121.png|572]]
+![[combinational-logic-circuits.png|572]]
 
 ## What are Combinational Circuits?
 
