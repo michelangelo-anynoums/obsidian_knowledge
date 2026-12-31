@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
-      "LiMap",
-      "LiBrickWall",
-      "LiSettings",
-      "LiRoad",
-      "LiNotebook"
+      "LiBrickWallFire",
+      "LiCable",
+      "LiAxe",
+      "LiWifi",
+      "LiMap"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -271,8 +271,6 @@
   "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Utilities/MAC manipulation.md": "FabLinux",
   "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Utilities/Proxy usage.md": "LiServer",
   "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Utilities/Tor service setup.md": "LiServer",
-  "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Utilities/Rolling codes.md": "LiBinary",
-  "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Utilities/Vulnerability methods.md": "LiBrokenLink",
   "Programming notes/Computer Science/Linux/Cybersecurity/Kali Linux": "LiBrickWallShield",
   "Programming notes/Computer Science/Linux/Cybersecurity/Kali Linux/Kali Linux.md": "LiNotebookPen",
   "Programming notes/Computer Science/Linux/Cybersecurity/Kali Linux/Kali Tools": "LiToolCase",
@@ -329,7 +327,6 @@
   "Programming notes/Computer Science/Linux/Core/Tools/gunzip.md": "LiFileStack",
   "Programming notes/Computer Science/Linux/Core/Terminal/Commands/01 - File & Directory Management.md": "LiFileCog2",
   "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/Analyzing network.md": "LiChartNetwork",
-  "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/ARP Spoofing.md": "LiLocate",
   "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/Internet interfaces.md": "LiEthernetPort",
   "Programming notes/Computer Science/Networking/Web technologies": "LiLaptopMinimal",
   "Programming notes/Computer Science/Networking/Web technologies/NGINX": "LiServer",
@@ -363,5 +360,12 @@
   "Programming notes/Physics/Notes/Electromagnetism/Modulation.md": "LiWaves",
   "Programming notes/Physics/Notes/Electromagnetism/Wave Basics.md": "LiAudioWaveform",
   "Programming notes/Physics/Notes/Electromagnetism/Waves abilities.md": "LiWavesVertical",
-  "Programming notes/Physics/Notes/Electromagnetism/Wireless Fundamentals.md": "LiWifi"
+  "Programming notes/Physics/Notes/Electromagnetism/Wireless Fundamentals.md": "LiWifi",
+  "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/Wi-Fi hacking/Access point terms.md": "LiWifi",
+  "Programming notes/Computer Science/Linux/Cybersecurity/Other techniques/Vulnerability methods.md": "LiBrokenLink",
+  "Programming notes/Computer Science/Linux/Cybersecurity/Other techniques/Rolling codes.md": "LiBinary",
+  "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/Attacks": "LiAxe",
+  "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/Attacks/ARP Spoofing.md": "LiLocate",
+  "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/Attacks/Reverse shell.md": "LiCable",
+  "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Utilities/Firewall config.md": "LiBrickWallFire"
 }

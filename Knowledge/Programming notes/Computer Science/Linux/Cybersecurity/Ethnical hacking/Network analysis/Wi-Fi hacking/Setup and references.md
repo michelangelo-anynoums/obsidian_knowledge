@@ -70,6 +70,8 @@ These tools are commonly used to observe Wi-Fi networks, capture wireless traffi
 > 
 > - 🦈 **Wireshark:** [[Detect deauthentication attacks]] — Detecting and analyzing deauthentication packets.
 
+> [!abstract] OSI model reference: [[OSI model]]
+
 ---
 
 ### 🔍 Reconnaissance Tools

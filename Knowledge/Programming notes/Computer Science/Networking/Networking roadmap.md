@@ -8,8 +8,8 @@
 
 **Understand how networks work.**
 
-- Network types: LAN, WAN, WLAN, MAN, PAN [[Network types]]
-- Network topologies: Star, Mesh, Bus, Ring
+- Network types: LAN, WAN, WLAN, MAN, PAN [[1. Network types]]
+- Network topologies: Star, Mesh, Bus, Ring [[2. Network topologies]]
 - Client / Server architecture
 - Peer-to-Peer (P2P)
 - Bandwidth, Latency, Throughput

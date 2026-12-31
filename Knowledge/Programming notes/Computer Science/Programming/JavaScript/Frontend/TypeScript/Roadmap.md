@@ -24,7 +24,7 @@ let isAdmin: boolean = false;
 
 ---
 
-## 02. 🧱 Basic Types
+## 02. 🧱 Basic Types [[02. Basic Types]]
 
 Learn the fundamental types.
 
