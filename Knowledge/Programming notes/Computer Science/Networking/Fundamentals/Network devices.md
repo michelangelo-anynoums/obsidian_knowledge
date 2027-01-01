@@ -447,7 +447,7 @@ BLOCK TCP 23   → Telnet
 
 > [!tip] 💡 Remember A firewall controls which network traffic is allowed or denied.
 
-🎥 [Firewalls Explained](https://www.youtube.com/watch?v=cfGvkiqTWe8)
+🎥 ![Firewalls Explained](https://www.youtube.com/watch?v=cfGvkiqTWe8)
 
 ---
 

@@ -65,6 +65,8 @@ Its antennas transmit and receive radio signals.
 
 💡 Your phone does not communicate directly with the entire internet through the tower. The operator's core network connects the radio access network to other networks.
 
+![[modern-cellular-architecture-diagram.png]]
+
 ---
 
 ## 🗺️ 3. What is a Cell?

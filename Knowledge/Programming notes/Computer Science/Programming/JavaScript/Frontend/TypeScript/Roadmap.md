@@ -47,7 +47,7 @@ let notDefined: undefined = undefined;
 
 ---
 
-## 03. 🔀 Type Inference
+## 03. 🔀 Type Inference [[03. Type Inference]]
 
 TypeScript can automatically detect types.
 

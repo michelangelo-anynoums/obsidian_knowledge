@@ -10,8 +10,8 @@
 
 - Network types: LAN, WAN, WLAN, MAN, PAN [[1. Network types]]
 - Network topologies: Star, Mesh, Bus, Ring [[2. Network topologies]]
-- Client / Server architecture
-- Peer-to-Peer (P2P)
+- Client / Server architecture [[3. Client and Server architecture]]
+- Peer-to-Peer (P2P) [[4. Peer-to-Peer (P2P)]]
 - Bandwidth, Latency, Throughput
 - Packets, Frames, Segments
 - Unicast, Broadcast, Multicast, Anycast

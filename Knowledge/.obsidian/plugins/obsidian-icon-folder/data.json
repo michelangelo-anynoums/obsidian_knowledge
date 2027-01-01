@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiConstruction",
+      "LiGrab",
       "LiBrickWallFire",
       "LiCable",
-      "LiAxe",
-      "LiWifi",
-      "LiMap"
+      "LiAxe"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -308,7 +308,6 @@
   "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/Wi-Fi hacking/Workflow.md": "LiWorkflow",
   "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/Wireshark": "FabServicestack",
   "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/Wireshark/Basics.md": "LiRoad",
-  "Programming notes/Computer Science/Linux/Cybersecurity/Kali Linux/Kali Tools/Tools/Find.md": "LiSearch",
   "Programming notes/Computer Science/Linux/Cybersecurity/Kali Linux/Kali Tools/Tools/mdk4.md": "LiWifiSync",
   "Programming notes/Computer Science/Linux/Cybersecurity/Other techniques": "LiTestTubes",
   "Programming notes/Computer Science/Linux/Cybersecurity/Other techniques/Google Dorks.md": "FabGoogle",
@@ -342,9 +341,7 @@
   "Programming notes/Computer Science/Networking/Web technologies/URL structure.md": "LiLink",
   "Programming notes/Computer Science/Networking/Web technologies/Search engine.md": "LiSearch",
   "Programming notes/Computer Science/Networking/Web technologies/Mobile network.md": "LiRadioTower",
-  "Programming notes/Computer Science/Networking/Web technologies/Network devices.md": "LiRadio",
   "Programming notes/Computer Science/Networking/Web technologies/OSI model.md": "LiBlocks",
-  "Programming notes/Computer Science/Networking/Web technologies/CISCO Network building.md": "🏗",
   "Programming notes/Computer Science/Networking/Fundamentals/Fundamentals.md": "LiRoad",
   "Programming notes/Computer Science/Programming/Concepts/XSS Types.md": "LiBrokenLink",
   "Programming notes/Computer Science/Programming/Concepts/Web ecosystem.md": "LiOpenVault",
@@ -367,5 +364,10 @@
   "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/Attacks": "LiAxe",
   "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/Attacks/ARP Spoofing.md": "LiLocate",
   "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Network analysis/Attacks/Reverse shell.md": "LiCable",
-  "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Utilities/Firewall config.md": "LiBrickWallFire"
+  "Programming notes/Computer Science/Linux/Cybersecurity/Ethnical hacking/Utilities/Firewall config.md": "LiBrickWallFire",
+  "Programming notes/Computer Science/Networking/Fundamentals/Network devices.md": "LiRadio",
+  "Programming notes/Computer Science/Linux/Core/Tools/Find.md": "LiSearch",
+  "Programming notes/Computer Science/Linux/Core/Tools/Grep.md": "LiGrab",
+  "Programming notes/Computer Science/Networking/Web technologies/CISCO Network/CISCO Network building.md": "🏗",
+  "Programming notes/Computer Science/Networking/Web technologies/CISCO Network": "LiConstruction"
 }
